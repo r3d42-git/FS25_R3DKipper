@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<modDesc descVersion="105">
+  <author>R3D</author>
+  <version>1.0.0.0</version>
+  <title>
+    <de>R3D-Kipper</de>
+    <en>R3D-Kipper</en>
+  </title>
+  <description>
+    <de>Dreiseitenkipper mit zwei oder drei Achsen, 600, 700 oder 780 PS, Automatikallrad, Zugmaul, K80 und Heckzapfwelle. 15.000 l oder 20.000 l mit 50 cm Bordwanderhöhung. Einzelspieler.
+Cummins 855 · Kriechbaum MegaPack 5.0
+Mercedes Benz V10 Soundpack V1.0 · joeykiller1000</de>
+    <en>Two- or three-axle three-way tipper with 600, 700 or 780 hp, automatic all-wheel drive, pin hitch, K80 and rear PTO. 15,000 l or 20,000 l with 50 cm extensions. Single player.
+Cummins 855 · Kriechbaum MegaPack 5.0
+Mercedes Benz V10 Soundpack V1.0 · joeykiller1000</en>
+  </description>
+  <iconFilename>icon.dds</iconFilename>
+  <multiplayer supported="false" />
+  <l10n>
+    <text name="r3dBeacons">
+      <en>Beacons</en>
+      <de>Rundumleuchten</de>
+    </text>
+    <text name="r3dBeacon0">
+      <en>None</en>
+      <de>Ohne</de>
+    </text>
+    <text name="r3dBeacon1">
+      <en>Low I</en>
+      <de>Niedrig I</de>
+    </text>
+    <text name="r3dBeacon2">
+      <en>Low II</en>
+      <de>Niedrig II</de>
+    </text>
+    <text name="r3dBeacon3">
+      <en>Tall</en>
+      <de>Hoch</de>
+    </text>
+    <text name="r3dExhaust">
+      <en>Exhaust</en>
+      <de>Auspuff</de>
+    </text>
+    <text name="r3dEndrohr">
+      <en>Short downturn</en>
+      <de>Kurz, seitlich nach unten</de>
+    </text>
+    <text name="r3dHochrohr">
+      <en>Vertical stack with rain cap</en>
+      <de>Hochrohr mit Klappe</de>
+    </text>
+    <text name="r3dAirFilter">
+      <en>Air cleaner</en>
+      <de>Luftfilter</de>
+    </text>
+    <text name="r3dAirStd">
+      <en>Standard</en>
+      <de>Standard</de>
+    </text>
+    <text name="r3dAirRaised">
+      <en>Raised intake</en>
+      <de>Hochgelegt</de>
+    </text>
+    <text name="r3dEngineSound">
+      <en>Engine sound</en>
+      <de>Motorsound</de>
+    </text>
+    <text name="r3dFrame">
+      <de>Rahmen</de>
+      <en>Chassis</en>
+    </text>
+    <text name="r3dTruckBlack">
+      <de>R3D-Rahmenschwarz</de>
+      <en>R3D chassis black</en>
+    </text>
+    <text name="r3dWalls">
+      <de>Bordwanderhöhung</de>
+      <en>Side extensions</en>
+    </text>
+    <text name="r3dStandard">
+      <de>Standard · 15.000 l</de>
+      <en>Standard · 15,000 l</en>
+    </text>
+    <text name="r3dHigh">
+      <de>Aufsatz 50 cm · 20.000 l</de>
+      <en>50 cm extensions · 20,000 l</en>
+    </text>
+    <text name="r3dPanels">
+      <de>Bordwände</de>
+      <en>Sideboards</en>
+    </text>
+  </l10n>
+  <specializations>
+    <specialization name="r3dTruckWipe" className="R3DTruckWipe" filename="R3DTruckWipe.lua" />
+    <specialization name="r3DTruckDrive" className="R3DTruckDrive" filename="R3DTruckDrive.lua" />
+    <specialization name="r3DTruckHud" className="R3DTruckHud" filename="R3DTruckHud.lua" />
+    <specialization name="r3dTruckPto" className="R3DTruckPto" filename="R3DTruckPto.lua" />
+    <specialization name="r3dTruckSound" className="R3DTruckSound" filename="R3DTruckSound.lua" />
+    <specialization name="r3dSideHold" className="R3DSideHold" filename="R3DSideHold.lua" />
+  </specializations>
+  <vehicleTypes>
+    <type name="r3dKipper" parent="tractor" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+      <specialization name="r3dTruckWipe" />
+      <specialization name="r3DTruckDrive" />
+      <specialization name="r3DTruckHud" />
+      <specialization name="r3dTruckPto" />
+      <specialization name="r3dTruckSound" />
+      <specialization name="fillVolume" />
+      <specialization name="dischargeable" />
+      <specialization name="trailer" />
+      <specialization name="r3dSideHold" />
+    </type>
+  </vehicleTypes>
+  <storeItems>
+    <storeItem xmlFilename="r3dKipper.xml" />
+  </storeItems>
+</modDesc>

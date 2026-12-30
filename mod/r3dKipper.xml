@@ -1,0 +1,1808 @@
+<?xml version='1.0' encoding='utf-8'?>
+<vehicle type="r3dKipper">
+  <annotation>Copyright (C) GIANTS Software GmbH, All Rights Reserved.</annotation>
+  <storeData>
+    <name>R3D-Kipper</name>
+    <specs>
+      <power>600</power>
+      <maxSpeed>70</maxSpeed>
+    </specs>
+    <functions>
+      <function>$l10n_function_truck</function>
+      <function>$l10n_function_tipper</function>
+    </functions>
+    <image>store.dds</image>
+    <price>157000</price>
+    <lifetime>600</lifetime>
+    <rotation>0</rotation>
+    <brand>LIZARD</brand>
+    <category>trucks</category>
+  </storeData>
+  <base>
+    <typeDesc>$l10n_typeDesc_truck</typeDesc>
+    <filename>r3dKipper.i3d</filename>
+    <sounds filename="sounds/Cummins855.xml" volumeFactor="0.8" />
+    <size width="2.65" length="7.450" lengthOffset="0.805" height="3.5" />
+    <components maxMass="26000">
+      <component centerOfMass="0 0.94 0.74" solverIterationCount="15" mass="6164" />
+      <component solverIterationCount="20" mass="1000" />
+      <joint component1="1" component2="2" node="componentJointAxle" rotLimit="0 0 5" rotLimitSpring="0 0 4000" rotLimitDamping="0 0 30" maxRotDriveForce="0 0 30" rotDriveRotation="0 0 0" rotDriveSpring="0 0 30" rotDriveDamping="0 0 30" transLimit="0 0 0" />
+    </components>
+    <schemaOverlay attacherJointPosition="0 0" name="TRUCK" />
+    <mapHotspot type="TRUCK" />
+  </base>
+  <wheels>
+    <rimMaterial materialTemplateName="RIM_DEFAULT" />
+    <wheelConfigurations>
+      <wheelConfiguration name="2 Achsen · 4×2 / 4×4 AUTO" price="0" brand="CONTINENTAL" saveId="CONTINENTAL_4X2">
+        <wheels autoRotateBackSpeed="2.1" differentialIndex="1">
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHT3/385_65R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontLeftReprPhys" driveNode="wheelFrontLeft" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="0.010" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21" offset="0.07" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHT3/385_65R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontRightReprPhys" driveNode="wheelFrontRight" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="0.010" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21" offset="0.07" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dual" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="2.5" repr="wheelBack01Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="405" damper="290" frictionScale="3" xOffset="-0.03" autoHoldBrakeFactor="1.5" />
+            <additionalWheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dualConnector" offset="0.05" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dual" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="2.5" repr="wheelBack01Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="405" damper="290" frictionScale="3" xOffset="-0.03" autoHoldBrakeFactor="1.5" />
+            <additionalWheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dualConnector" offset="0.05" />
+          </wheel>
+        </wheels>
+        <size length="7.450" lengthOffset="0.805" />
+        <aiAgent height="3.50" />
+        <shopOffset translation="0 -0.306 0" rotation="0.005 0 0" />
+        <objectChange node="FW_SoloFenders" visibilityActive="true" />
+        <objectChange node="FW_Toolbox" visibilityActive="true" />
+        <objectChange node="FW_Tandem" visibilityActive="false" />
+      </wheelConfiguration>
+      <wheelConfiguration name="2 Achsen · XM47 405/70 R20 + 3 Zoll" price="0" brand="MICHELIN" saveId="MICHELIN_XM47_405">
+        <wheels autoRotateBackSpeed="2.1" differentialIndex="1">
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontLeftReprPhys" driveNode="wheelFrontLeft" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0456" xOffset="-0.065" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 20.16" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontRightReprPhys" driveNode="wheelFrontRight" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0456" xOffset="-0.065" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 20.16" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="2.5" repr="wheelBack01Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="405" damper="290" frictionScale="3" xOffset="0.25" yOffset="-0.0656" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 20.16" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="2.5" repr="wheelBack01Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="405" damper="290" frictionScale="3" xOffset="0.25" yOffset="-0.0656" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 20.16" offset="-0.055" />
+          </wheel>
+        </wheels>
+        <size length="7.450" lengthOffset="0.805" />
+        <aiAgent height="3.50" />
+        <shopOffset translation="0 -0.2298 0" rotation="0.005 0 0" />
+        <objectChange node="FW_SoloFenders" visibilityActive="true" />
+        <objectChange node="FW_Toolbox" visibilityActive="true" />
+        <objectChange node="FW_Tandem" visibilityActive="false" />
+      </wheelConfiguration>
+      <wheelConfiguration name="2 Achsen · RIDEMAX FL 693 M 500/45 R22.5 + 3 Zoll" price="0" brand="BKT" saveId="BKT_FL693M_500">
+        <wheels autoRotateBackSpeed="2.1" differentialIndex="1" ackermannSteeringIndex="2">
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontLeftReprPhys" driveNode="wheelFrontLeft" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0704" xOffset="-0.06" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21.6" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontRightReprPhys" driveNode="wheelFrontRight" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0704" xOffset="-0.06" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21.6" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="2.5" repr="wheelBack01Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="405" damper="290" frictionScale="3" xOffset="0.25" yOffset="-0.0904" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="2.5" repr="wheelBack01Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="405" damper="290" frictionScale="3" xOffset="0.25" yOffset="-0.0904" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+        </wheels>
+        <size length="7.450" lengthOffset="0.805" />
+        <aiAgent height="3.50" />
+        <shopOffset translation="0 -0.2298 0" rotation="0.005 0 0" />
+        <objectChange node="FW_SoloFenders" visibilityActive="true" />
+        <objectChange node="FW_Toolbox" visibilityActive="true" />
+        <objectChange node="FW_Tandem" visibilityActive="false" />
+      </wheelConfiguration>
+      <wheelConfiguration name="2 Achsen · 398 MPT 445/65 R22.5 + 3 Zoll" price="0" brand="ALLIANCE" saveId="ALLIANCE_398_445">
+        <wheels autoRotateBackSpeed="2.1" differentialIndex="1" ackermannSteeringIndex="3">
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontLeftReprPhys" driveNode="wheelFrontLeft" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0202" xOffset="-0.118" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21.6" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontRightReprPhys" driveNode="wheelFrontRight" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0202" xOffset="-0.118" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21.6" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="2.5" repr="wheelBack01Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="405" damper="290" frictionScale="3" xOffset="0.24" yOffset="-0.0402" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="2.5" repr="wheelBack01Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="405" damper="290" frictionScale="3" xOffset="0.24" yOffset="-0.0402" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+        </wheels>
+        <size length="7.450" lengthOffset="0.805" />
+        <aiAgent height="3.50" />
+        <shopOffset translation="0 -0.2298 0" rotation="0.005 0 0" />
+        <objectChange node="FW_SoloFenders" visibilityActive="true" />
+        <objectChange node="FW_Toolbox" visibilityActive="true" />
+        <objectChange node="FW_Tandem" visibilityActive="false" />
+      </wheelConfiguration>
+      <wheelConfiguration name="3 Achsen · 6×4 / 6×6 AUTO" price="11000" brand="CONTINENTAL" saveId="TANDEM_CONTINENTAL_4X2">
+        <wheels autoRotateBackSpeed="2.1" differentialIndex="2" ackermannSteeringIndex="4">
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHT3/385_65R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontLeftReprPhys" driveNode="wheelFrontLeft" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="0.010" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21" offset="0.07" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHT3/385_65R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontRightReprPhys" driveNode="wheelFrontRight" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="0.010" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21" offset="0.07" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dual" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack01Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="-0.03" autoHoldBrakeFactor="1.5" />
+            <additionalWheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dualConnector" offset="0.05" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dual" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack01Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="-0.03" autoHoldBrakeFactor="1.5" />
+            <additionalWheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dualConnector" offset="0.05" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dual" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack02Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="-0.03" autoHoldBrakeFactor="1.5" />
+            <additionalWheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dualConnector" offset="0.05" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dual" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack02Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="-0.03" autoHoldBrakeFactor="1.5" />
+            <additionalWheel filename="$data/shared/wheels/tires/continental/contiHybridHD3/315_80R22_5.xml" configId="dualConnector" offset="0.05" />
+          </wheel>
+        </wheels>
+        <size length="7.450" lengthOffset="0.805" />
+        <aiAgent height="3.50" />
+        <shopOffset translation="0 -0.306 0" rotation="0.005 0 0" />
+        <objectChange node="FW_SoloFenders" visibilityActive="false" />
+        <objectChange node="FW_Toolbox" visibilityActive="false" />
+        <objectChange node="FW_Tandem" visibilityActive="true" />
+      </wheelConfiguration>
+      <wheelConfiguration name="3 Achsen · XM47 405/70 R20 + 3 Zoll" price="11000" brand="MICHELIN" saveId="TANDEM_MICHELIN_XM47_405">
+        <wheels autoRotateBackSpeed="2.1" differentialIndex="2" ackermannSteeringIndex="4">
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontLeftReprPhys" driveNode="wheelFrontLeft" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0456" xOffset="-0.065" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 20.16" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontRightReprPhys" driveNode="wheelFrontRight" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0456" xOffset="-0.065" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 20.16" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack01Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.25" yOffset="-0.0656" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 20.16" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack01Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.25" yOffset="-0.0656" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 20.16" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack02Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.25" yOffset="-0.0656" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 20.16" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/michelin/xm47/405_70R20.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack02Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.25" yOffset="-0.0656" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 20.16" offset="-0.055" />
+          </wheel>
+        </wheels>
+        <size length="7.450" lengthOffset="0.805" />
+        <aiAgent height="3.50" />
+        <shopOffset translation="0 -0.2298 0" rotation="0.005 0 0" />
+        <objectChange node="FW_SoloFenders" visibilityActive="false" />
+        <objectChange node="FW_Toolbox" visibilityActive="false" />
+        <objectChange node="FW_Tandem" visibilityActive="true" />
+      </wheelConfiguration>
+      <wheelConfiguration name="3 Achsen · RIDEMAX FL 693 M 500/45 R22.5 + 3 Zoll" price="11000" brand="BKT" saveId="TANDEM_BKT_FL693M_500">
+        <wheels autoRotateBackSpeed="2.1" differentialIndex="2" ackermannSteeringIndex="5">
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontLeftReprPhys" driveNode="wheelFrontLeft" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0704" xOffset="-0.06" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21.6" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontRightReprPhys" driveNode="wheelFrontRight" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0704" xOffset="-0.06" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21.6" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack01Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.25" yOffset="-0.0904" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack01Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.25" yOffset="-0.0904" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack02Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.25" yOffset="-0.0904" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/bkt/ridemaxFL693M/500_45R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack02Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.25" yOffset="-0.0904" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+        </wheels>
+        <size length="7.450" lengthOffset="0.805" />
+        <aiAgent height="3.50" />
+        <shopOffset translation="0 -0.2298 0" rotation="0.005 0 0" />
+        <objectChange node="FW_SoloFenders" visibilityActive="false" />
+        <objectChange node="FW_Toolbox" visibilityActive="false" />
+        <objectChange node="FW_Tandem" visibilityActive="true" />
+      </wheelConfiguration>
+      <wheelConfiguration name="3 Achsen · 398 MPT 445/65 R22.5 + 3 Zoll" price="11000" brand="ALLIANCE" saveId="TANDEM_ALLIANCE_398_445">
+        <wheels autoRotateBackSpeed="2.1" differentialIndex="2" ackermannSteeringIndex="6">
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontLeftReprPhys" driveNode="wheelFrontLeft" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0202" xOffset="-0.118" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21.6" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="1" restLoad="2.5" repr="wheelFrontRightReprPhys" driveNode="wheelFrontRight" mass="0.5" forcePointRatio="0.25" initialCompression="25" suspTravel="0.07" spring="115" damper="150" frictionScale="1.7" yOffset="-0.0202" xOffset="-0.118" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="6|0" nodeRight="6|1" widthAndDiam="20 21.6" offset="0.04" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack01Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.24" yOffset="-0.0402" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack01Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.24" yOffset="-0.0402" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="true" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack02Left" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.24" yOffset="-0.0402" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+          <wheel filename="$data/shared/wheels/tires/alliance/398MPT/445_65R22_5.xml" isLeft="false" hasTireTracks="true" hasParticles="true">
+            <physics rotSpeed="0" restLoad="1.5" repr="wheelBack02Right" mass="0.5" forcePointRatio="0.25" initialCompression="5" suspTravel="0.07" spring="240" damper="180" frictionScale="3" xOffset="0.24" yOffset="-0.0402" autoHoldBrakeFactor="1.5" />
+            <innerRim filename="$data/shared/wheels/hubs/hubTrucks.i3d" nodeLeft="5|0" nodeRight="5|1" widthAndDiam="20 21.6" offset="-0.055" />
+          </wheel>
+        </wheels>
+        <size length="7.450" lengthOffset="0.805" />
+        <aiAgent height="3.50" />
+        <shopOffset translation="0 -0.2298 0" rotation="0.005 0 0" />
+        <objectChange node="FW_SoloFenders" visibilityActive="false" />
+        <objectChange node="FW_Toolbox" visibilityActive="false" />
+        <objectChange node="FW_Tandem" visibilityActive="true" />
+      </wheelConfiguration>
+    </wheelConfigurations>
+    <ackermannSteeringConfigurations>
+      <ackermannSteering rotSpeed="38" rotMax="45" rotCenterNode="steeringCenterNode" />
+      <ackermannSteering rotSpeed="38" rotMax="35" rotCenterNode="steeringCenterNode" />
+      <ackermannSteering rotSpeed="38" rotMax="32" rotCenterNode="steeringCenterNode" />
+      <ackermannSteering rotSpeed="38" rotMax="45" rotCenterNode="tandemCenter" />
+      <ackermannSteering rotSpeed="38" rotMax="35" rotCenterNode="tandemCenter" />
+      <ackermannSteering rotSpeed="38" rotMax="32" rotCenterNode="tandemCenter" />
+    </ackermannSteeringConfigurations>
+  </wheels>
+  <lights>
+    <states>
+      <state lightTypes="0" />
+    </states>
+    <realLights>
+      <low>
+        <light node="frontLightLow" lightTypes="0" excludedLightTypes="3" />
+        <light node="highBeamLow" lightTypes="3" />
+        <turnLightLeft node="turnLightLeftFrontLow" />
+        <turnLightLeft node="turnLightLeftBackLow" />
+        <turnLightRight node="turnLightRightFrontLow" />
+        <turnLightRight node="turnLightRightBackLow" />
+      </low>
+      <high>
+        <light node="frontLightHigh" lightTypes="0" excludedLightTypes="3" />
+        <light node="licensePlateLightHigh" lightTypes="0" />
+        <light node="backLightsHigh" lightTypes="0" />
+        <light node="highBeamHigh" lightTypes="3" />
+        <brakeLight node="brakeHigh" />
+        <turnLightLeft node="turnLightLeftFront" />
+        <turnLightRight node="turnLightRightFront" />
+        <turnLightLeft node="turnLightLeftBack" />
+        <turnLightRight node="turnLightRightBack" />
+        <reverseLight node="reverseLightHigh" />
+      </high>
+    </realLights>
+    <beaconLights>
+      <beaconLight node="beacon09Left" filename="$data/shared/assets/beaconLights/lizard/beaconLight09.xml" mountType="SURFACE" />
+      <beaconLight node="beacon09Right" filename="$data/shared/assets/beaconLights/lizard/beaconLight09.xml" mountType="SURFACE" />
+      <beaconLight node="beacon10Left" filename="$data/shared/assets/beaconLights/lizard/beaconLight10.xml" mountType="SURFACE" />
+      <beaconLight node="beacon10Right" filename="$data/shared/assets/beaconLights/lizard/beaconLight10.xml" mountType="SURFACE" />
+      <beaconLight node="beacon02Left" filename="$data/shared/assets/beaconLights/lizard/beaconLight02.xml" mountType="SURFACE" />
+      <beaconLight node="beacon02Right" filename="$data/shared/assets/beaconLights/lizard/beaconLight02.xml" mountType="SURFACE" />
+    </beaconLights>
+    <turnLights>
+      <turnLightLeft node="BlinkLeft" uvSlotIndex="1" intensity="6" />
+      <turnLightRight node="BlinkRight" uvSlotIndex="1" intensity="6" />
+    </turnLights>
+    <defaultLights>
+      <defaultLight node="LowBeam" toggleVisibility="true" lightTypes="0 3" />
+      <defaultLight node="Tail" uvSlotIndex="1" intensity="2.5" lightTypes="0 3" />
+      <defaultLight node="RoofPosition" toggleVisibility="true" lightTypes="0 3" />
+      <defaultLight node="RoofCorner" toggleVisibility="true" lightTypes="0 3" />
+      <defaultLight node="TankMarker" toggleVisibility="true" lightTypes="0 3" />
+      <defaultLight node="AuxHigh" toggleVisibility="true" lightTypes="3" />
+    </defaultLights>
+    <brakeLights>
+      <brakeLight node="Brake" uvSlotIndex="1" intensity="4.8" />
+    </brakeLights>
+    <reverseLights>
+      <reverseLight node="Reverse" uvSlotIndex="1" intensity="4" />
+    </reverseLights>
+    <dashboards>
+      <dashboard displayType="VISIBILITY" node="LampeLinks" valueType="turnLightLeft" idleValue="0" />
+      <dashboard displayType="VISIBILITY" node="LampeRechts" valueType="turnLightRight" idleValue="0" />
+      <dashboard displayType="VISIBILITY" node="LampeFern" valueType="lightState" idleValue="0" lightTypes="3" />
+      <dashboard displayType="VISIBILITY" node="LampeWarn" valueType="turnLightHazard" idleValue="0" />
+      <dashboard displayType="VISIBILITY" node="LichtSkalen" valueType="lightState" idleValue="0" lightTypes="0 3" />
+      <dashboard displayType="VISIBILITY" node="LichtZeigerSpeed" valueType="lightState" idleValue="0" lightTypes="0 3" />
+      <dashboard displayType="VISIBILITY" node="LichtZeigerRPM" valueType="lightState" idleValue="0" lightTypes="0 3" />
+      <dashboard displayType="VISIBILITY" node="LichtZeigerLuft" valueType="lightState" idleValue="0" lightTypes="0 3" />
+      <dashboard displayType="VISIBILITY" node="LichtZeigerWasser" valueType="lightState" idleValue="0" lightTypes="0 3" />
+      <dashboard displayType="VISIBILITY" node="LichtZeigerOel" valueType="lightState" idleValue="0" lightTypes="0 3" />
+      <dashboard displayType="VISIBILITY" node="LichtZeigerDiesel" valueType="lightState" idleValue="0" lightTypes="0 3" />
+    </dashboards>
+  </lights>
+  <licensePlates>
+    <licensePlate node="licensePlateFront" position="FRONT" preferedType="ELONGATED" placementArea="0.07 0.27 0.17 0.27" />
+    <licensePlate node="licensePlateBack" position="BACK" preferedType="ELONGATED" placementArea="0.07 0.27 0.17 0.27" />
+  </licensePlates>
+  <speedRotatingParts>
+    <speedRotatingPart node="kardanShaftPart_fh16" wheelScale="5" wheelIndex="3" />
+    <speedRotatingPart node="kardanShaft4x2" wheelScale="5" wheelIndex="3" />
+    <speedRotatingPart node="kardanShaft4x2_fh16" wheelScale="5" wheelIndex="3" />
+  </speedRotatingParts>
+  <attacherJoints comboDuration="2">
+    <attacherJointConfigurations>
+      <attacherJointConfiguration>
+        <attacherJoint node="trailerAttacherJointBack" jointType="trailer" lowerRotLimit="25 65 50" allowsJointLimitMovement="false" comboTime="1" disabledByAttacherJoints="2">
+          <distanceToGround lower="0.44" upper="0.99" />
+          <transNode node="FW_Zugmaul" minY="0.44" maxY="0.99" height="0.25" />
+          <schema position="1 0" rotation="0" invertX="false" />
+          <visuals nodes="FW_Zugmaul" hide="FW_K80" />
+        </attacherJoint>
+        <attacherJoint node="trailerAttacherJointBackLow" jointType="trailerLow" lowerRotLimit="25 65 50" allowsJointLimitMovement="false" comboTime="1" disabledByAttacherJoints="1" lowerTransLimit="0 0 0">
+          <distanceToGround lower="0.44" upper="0.85" />
+          <transNode node="FW_K80" minY="0.44" maxY="0.85" height="0.21" />
+          <schema position="1 0" rotation="0" invertX="false" />
+          <visuals nodes="FW_K80" hide="FW_Zugmaul" />
+          <steeringBars leftNode="rearBarLeft" rightNode="rearBarRight" />
+        </attacherJoint>
+      </attacherJointConfiguration>
+    </attacherJointConfigurations>
+  </attacherJoints>
+  <connectionHoses>
+    <target attacherJointIndices="1 2" type="airDoubleRed" node="rearRed" socket="air_red" />
+    <target attacherJointIndices="1 2" type="airDoubleYellow" node="rearYellow" socket="air_yellow" />
+    <target attacherJointIndices="1 2" type="electric" node="rearPower" socket="electric_metal" />
+    <target attacherJointIndices="1 2" type="hydraulicIn" node="rearIn1" socket="hydraulic01" />
+    <target attacherJointIndices="1 2" type="hydraulicOut" node="rearOut1" socket="hydraulic02" />
+    <target attacherJointIndices="1 2" type="hydraulicIn" node="rearIn2" socket="hydraulic01" />
+    <target attacherJointIndices="1 2" type="hydraulicOut" node="rearOut2" socket="hydraulic02" />
+  </connectionHoses>
+  <enterable isTabbable="true">
+    <enterReferenceNode node="fh16_main_component1" />
+    <exitPoint node="exitPoint" />
+    <cameras>
+      <camera node="outdoorCamera" rotatable="true" rotateNode="outdoorCameraTarget" limit="true" useWorldXZRotation="true" rotMinX="-1.4" rotMaxX="1" transMin="5.6" transMax="40" translation="0 0 9.75" rotation="-18 180 0" positionSmoothingParameter="0.05" useMirror="true">
+        <raycastNode node="cameraRaycastNode1" />
+        <raycastNode node="cameraRaycastNode2" />
+        <raycastNode node="cameraRaycastNode3" />
+      </camera>
+      <camera node="indoorCamera" rotatable="true" limit="true" rotMinX="-1.1" rotMaxX="0.4" transMin="0" transMax="0" useMirror="true" isInside="true" positionSmoothingParameter="0.4" />
+    </cameras>
+    <characterNode node="playerSkin" cameraMinDistance="0.5">
+      <target ikChain="leftArm" targetNode="playerLeftHandTarget" poseId="wideFingers" />
+      <target ikChain="rightArm" targetNode="playerRightHandTarget" poseId="wideFingers" />
+      <target ikChain="leftFoot" targetNode="playerLeftFootTarget" />
+      <target ikChain="rightFoot" targetNode="playerRightFootTarget" />
+    </characterNode>
+    <mirrors>
+      <mirror node="mirrorLeft" prio="1" />
+      <mirror node="mirrorRight" prio="1" />
+      <mirror node="mirrorRightLower" prio="2" />
+    </mirrors>
+  </enterable>
+  <motorized statsType="truck">
+    <consumerConfigurations>
+      <consumerConfiguration>
+        <consumer fillUnitIndex="1" usage="240" fillType="diesel" />
+        <consumer fillUnitIndex="2" usage="20" fillType="def" />
+        <consumer fillUnitIndex="3" usage="300" fillType="air" permanentConsumption="false" refillLitersPerSecond="350" refillCapacityPercentage="0.5" />
+      </consumerConfiguration>
+      <consumerConfiguration>
+        <consumer fillUnitIndex="1" usage="280" fillType="diesel" />
+        <consumer fillUnitIndex="2" usage="23.2" fillType="def" />
+        <consumer fillUnitIndex="3" usage="300" fillType="air" permanentConsumption="false" refillLitersPerSecond="350" refillCapacityPercentage="0.5" />
+      </consumerConfiguration>
+      <consumerConfiguration>
+        <consumer fillUnitIndex="1" usage="312" fillType="diesel" />
+        <consumer fillUnitIndex="2" usage="26.1" fillType="def" />
+        <consumer fillUnitIndex="3" usage="300" fillType="air" permanentConsumption="false" refillLitersPerSecond="350" refillCapacityPercentage="0.5" />
+      </consumerConfiguration>
+    </consumerConfigurations>
+    <differentialConfigurations>
+      <differentialConfiguration>
+        <differentials>
+          <differential torqueRatio="0.5" maxSpeedRatio="1.4" wheelIndex1="1" wheelIndex2="2" />
+          <differential torqueRatio="0.5" maxSpeedRatio="1.5" wheelIndex1="3" wheelIndex2="4" />
+          <differential torqueRatio="0.5" maxSpeedRatio="1.4" differentialIndex1="1" differentialIndex2="2" />
+        </differentials>
+      </differentialConfiguration>
+      <differentialConfiguration>
+        <differentials>
+          <differential torqueRatio="0.5" maxSpeedRatio="1.4" wheelIndex1="1" wheelIndex2="2" />
+          <differential torqueRatio="0.5" maxSpeedRatio="1.5" wheelIndex1="3" wheelIndex2="4" />
+          <differential torqueRatio="0.5" maxSpeedRatio="1.5" wheelIndex1="5" wheelIndex2="6" />
+          <differential torqueRatio="0.5" maxSpeedRatio="1.4" differentialIndex1="2" differentialIndex2="3" />
+          <differential torqueRatio="0.5" maxSpeedRatio="1.4" differentialIndex1="1" differentialIndex2="4" />
+        </differentials>
+      </differentialConfiguration>
+    </differentialConfigurations>
+    <motorConfigurations>
+      <motorConfiguration name="R3D 2660" hp="600" price="0">
+        <motor torqueScale="2.465" minRpm="550" maxRpm="2200" maxForwardSpeed="70" maxBackwardSpeed="15" brakeForce="6" lowBrakeForceScale="0.1" accelerationLimit="1.6" dampingRateScale="0.4" ptoMotorRpmRatio="4">
+          <torque rpm="850" torque="0.9" />
+          <torque rpm="1000" torque="1.0" />
+          <torque rpm="1450" torque="1.0" />
+          <torque rpm="1900" torque="0.9" />
+          <torque rpm="2200" torque="0.7" />
+          <torque rpm="2500" torque="0.2" />
+        </motor>
+        <transmission autoGearChangeTime="0" gearChangeTime="0" startGearThreshold="0.5" axleRatio="15" name="$l10n_info_transmission_powerShift">
+          <directionChange useGear="true" changeTime="0.5" />
+          <forwardGear gearRatio="11.73" name="1" actionName="SHIFT_GEAR_SELECT_1" />
+          <forwardGear gearRatio="9.21" name="2" actionName="-" />
+          <forwardGear gearRatio="7.09" name="3" actionName="SHIFT_GEAR_SELECT_2" />
+          <forwardGear gearRatio="5.57" name="4" actionName="-" />
+          <forwardGear gearRatio="4.35" name="5" actionName="SHIFT_GEAR_SELECT_3" />
+          <forwardGear gearRatio="3.41" name="6" actionName="-" />
+          <forwardGear gearRatio="2.70" name="7" actionName="SHIFT_GEAR_SELECT_4" />
+          <forwardGear gearRatio="2.12" name="8" actionName="-" />
+          <forwardGear gearRatio="1.63" name="9" actionName="SHIFT_GEAR_SELECT_5" />
+          <forwardGear gearRatio="1.28" name="10" actionName="SHIFT_GEAR_SELECT_6" />
+          <forwardGear gearRatio="1.00" name="11" actionName="SHIFT_GEAR_SELECT_7" />
+          <forwardGear gearRatio="0.78" name="12" actionName="SHIFT_GEAR_SELECT_8" />
+          <backwardGear gearRatio="10.06866667" name="R1" />
+          <backwardGear gearRatio="7.41400000" name="R2" />
+          <backwardGear gearRatio="5.90333333" name="R3" />
+          <backwardGear gearRatio="3.74000000" name="R4" />
+        </transmission>
+        <objectChange node="FW_Typ2660" visibilityActive="true" visibilityInactive="false" />
+      </motorConfiguration>
+      <motorConfiguration name="R3D 2670" hp="700" price="25000" consumerConfigurationIndex="2">
+        <motor torqueScale="2.876" minRpm="550" maxRpm="2200" maxForwardSpeed="70" maxBackwardSpeed="15" brakeForce="6" lowBrakeForceScale="0.1" accelerationLimit="1.6" dampingRateScale="0.45" ptoMotorRpmRatio="4">
+          <torque rpm="850" torque="0.9" />
+          <torque rpm="1000" torque="1.0" />
+          <torque rpm="1450" torque="1.0" />
+          <torque rpm="1900" torque="0.9" />
+          <torque rpm="2200" torque="0.7" />
+          <torque rpm="2500" torque="0.2" />
+        </motor>
+        <transmission autoGearChangeTime="0" gearChangeTime="0" startGearThreshold="0.5" axleRatio="15" name="$l10n_info_transmission_powerShift">
+          <directionChange useGear="true" changeTime="0.5" />
+          <forwardGear gearRatio="11.73" name="1" actionName="SHIFT_GEAR_SELECT_1" />
+          <forwardGear gearRatio="9.21" name="2" actionName="-" />
+          <forwardGear gearRatio="7.09" name="3" actionName="SHIFT_GEAR_SELECT_2" />
+          <forwardGear gearRatio="5.57" name="4" actionName="-" />
+          <forwardGear gearRatio="4.35" name="5" actionName="SHIFT_GEAR_SELECT_3" />
+          <forwardGear gearRatio="3.41" name="6" actionName="-" />
+          <forwardGear gearRatio="2.70" name="7" actionName="SHIFT_GEAR_SELECT_4" />
+          <forwardGear gearRatio="2.12" name="8" actionName="-" />
+          <forwardGear gearRatio="1.63" name="9" actionName="SHIFT_GEAR_SELECT_5" />
+          <forwardGear gearRatio="1.28" name="10" actionName="SHIFT_GEAR_SELECT_6" />
+          <forwardGear gearRatio="1.00" name="11" actionName="SHIFT_GEAR_SELECT_7" />
+          <forwardGear gearRatio="0.78" name="12" actionName="SHIFT_GEAR_SELECT_8" />
+          <backwardGear gearRatio="10.06866667" name="R1" />
+          <backwardGear gearRatio="7.41400000" name="R2" />
+          <backwardGear gearRatio="5.90333333" name="R3" />
+          <backwardGear gearRatio="3.74000000" name="R4" />
+        </transmission>
+        <objectChange node="FW_Typ2670" visibilityActive="true" visibilityInactive="false" />
+      </motorConfiguration>
+      <motorConfiguration name="R3D 2680" hp="780" price="50000" consumerConfigurationIndex="3">
+        <motor torqueScale="3.205" minRpm="550" maxRpm="2200" maxForwardSpeed="70" maxBackwardSpeed="15" brakeForce="6" lowBrakeForceScale="0.1" accelerationLimit="1.6" dampingRateScale="0.55" ptoMotorRpmRatio="4">
+          <torque rpm="850" torque="0.9" />
+          <torque rpm="1000" torque="1.0" />
+          <torque rpm="1450" torque="1.0" />
+          <torque rpm="1900" torque="0.9" />
+          <torque rpm="2200" torque="0.7" />
+          <torque rpm="2500" torque="0.2" />
+        </motor>
+        <transmission autoGearChangeTime="0" gearChangeTime="0" startGearThreshold="0.5" axleRatio="15" name="$l10n_info_transmission_powerShift">
+          <directionChange useGear="true" changeTime="0.5" />
+          <forwardGear gearRatio="11.73" name="1" actionName="SHIFT_GEAR_SELECT_1" />
+          <forwardGear gearRatio="9.21" name="2" actionName="-" />
+          <forwardGear gearRatio="7.09" name="3" actionName="SHIFT_GEAR_SELECT_2" />
+          <forwardGear gearRatio="5.57" name="4" actionName="-" />
+          <forwardGear gearRatio="4.35" name="5" actionName="SHIFT_GEAR_SELECT_3" />
+          <forwardGear gearRatio="3.41" name="6" actionName="-" />
+          <forwardGear gearRatio="2.70" name="7" actionName="SHIFT_GEAR_SELECT_4" />
+          <forwardGear gearRatio="2.12" name="8" actionName="-" />
+          <forwardGear gearRatio="1.63" name="9" actionName="SHIFT_GEAR_SELECT_5" />
+          <forwardGear gearRatio="1.28" name="10" actionName="SHIFT_GEAR_SELECT_6" />
+          <forwardGear gearRatio="1.00" name="11" actionName="SHIFT_GEAR_SELECT_7" />
+          <forwardGear gearRatio="0.78" name="12" actionName="SHIFT_GEAR_SELECT_8" />
+          <backwardGear gearRatio="10.06866667" name="R1" />
+          <backwardGear gearRatio="7.41400000" name="R2" />
+          <backwardGear gearRatio="5.90333333" name="R3" />
+          <backwardGear gearRatio="3.74000000" name="R4" />
+        </transmission>
+        <objectChange node="FW_Typ2680" visibilityActive="true" visibilityInactive="false" />
+      </motorConfiguration>
+    </motorConfigurations>
+    <motorStartDuration>1807</motorStartDuration>
+    <exhaustEffects>
+      <exhaustEffect node="smokeSide" filename="$data/effects/exhaust/exhaust.i3d" upFactor="0.31" minRpmColor="0.065 0.063 0.060 0.18" maxRpmColor="0.023 0.022 0.021 1.65" minRpmScale="0.09" maxRpmScale="0.55" />
+      <exhaustEffect node="smokeTop" filename="$data/effects/exhaust/exhaust.i3d" upFactor="0.78" minRpmColor="0.065 0.063 0.060 0.18" maxRpmColor="0.023 0.022 0.021 1.65" minRpmScale="0.09" maxRpmScale="0.55" />
+    </exhaustEffects>
+    <exhaustFlap node="FW_Auspuffklappe" rotationAxis="3" maxRot="-82" />
+    <dashboards>
+      <dashboard displayType="ROT" node="ZeigerOel" valueType="rpm" rotAxis="3" minValueRot="0" maxValueRot="2500" minRot="46" maxRot="-46" doInterpolation="true" interpolationSpeed="10" groups="MOTOR_ACTIVE" />
+      <dashboard displayType="ROT" node="ZeigerWasser" valueType="motorTemperature" rotAxis="3" minValueRot="40" maxValueRot="120" minRot="46" maxRot="-46" doInterpolation="true" interpolationSpeed="0.2" groups="MOTOR_ACTIVE" />
+      <dashboard displayType="ROT" node="ZeigerRPM" valueType="rpm" rotAxis="3" minValueRot="0" maxValueRot="3000" minRot="125" maxRot="-125" doInterpolation="true" interpolationSpeed="10" groups="MOTOR_ACTIVE" />
+      <dashboard displayType="ROT" node="ZeigerSpeed" valueType="speed" rotAxis="3" minValueRot="0" maxValueRot="120" minRot="125" maxRot="-125" doInterpolation="true" interpolationSpeed="10" groups="MOTOR_ACTIVE" />
+      <dashboard displayType="VISIBILITY" node="LampePark" valueType="directionNeutral" idleValue="0" groups="MOTOR_RUNNING" />
+      <dashboard displayType="VISIBILITY" node="LampeWasser" valueType="motorTemperatureWarning" idleValue="0" warningThresholdMin="105" groups="MOTOR_RUNNING" />
+    </dashboards>
+  </motorized>
+  <drivable>
+    <steeringWheel node="steeringWheel" indoorRotation="360" outdoorRotation="25" />
+  </drivable>
+  <ai>
+    <agent frontWheelNodes="wheelFrontLeft wheelFrontRight" />
+    <collisionTrigger useSize="true" />
+  </ai>
+  <foliageBending>
+    <bendingNode minX="-1.32" maxX="1.32" minZ="-2.65" maxZ="4.5" yOffset="0.65" />
+  </foliageBending>
+  <wearable wearDuration="480" workMultiplier="5" fieldMultiplier="2" />
+  <washable dirtDuration="90" washDuration="1" workMultiplier="3" fieldMultiplier="3.5" />
+  <design4Configurations title="$l10n_r3dEngineSound">
+    <design4Configuration name="Cummins 855" price="0" saveId="CUMMINS855" isDefault="true" />
+    <design4Configuration name="Mercedes-Benz V10" price="0" saveId="MBV10" />
+  </design4Configurations>
+  <powerTakeOffs>
+    <output outputNode="ptoBack" attacherJointIndices="1 2">
+      <objectChange node="FW_Zapfwellenschutz" visibilityActive="false" visibilityInactive="true" />
+    </output>
+  </powerTakeOffs>
+  <designConfigurations title="$l10n_r3dBeacons">
+    <designConfiguration name="$l10n_r3dBeacon0" price="0">
+      <objectChange node="beacon09Left" visibilityActive="false" />
+      <objectChange node="beacon09Right" visibilityActive="false" />
+      <objectChange node="beacon10Left" visibilityActive="false" />
+      <objectChange node="beacon10Right" visibilityActive="false" />
+      <objectChange node="beacon02Left" visibilityActive="false" />
+      <objectChange node="beacon02Right" visibilityActive="false" />
+    </designConfiguration>
+    <designConfiguration name="$l10n_r3dBeacon1" price="150">
+      <objectChange node="beacon09Left" visibilityActive="true" />
+      <objectChange node="beacon09Right" visibilityActive="true" />
+      <objectChange node="beacon10Left" visibilityActive="false" />
+      <objectChange node="beacon10Right" visibilityActive="false" />
+      <objectChange node="beacon02Left" visibilityActive="false" />
+      <objectChange node="beacon02Right" visibilityActive="false" />
+    </designConfiguration>
+    <designConfiguration name="$l10n_r3dBeacon2" price="150">
+      <objectChange node="beacon09Left" visibilityActive="false" />
+      <objectChange node="beacon09Right" visibilityActive="false" />
+      <objectChange node="beacon10Left" visibilityActive="true" />
+      <objectChange node="beacon10Right" visibilityActive="true" />
+      <objectChange node="beacon02Left" visibilityActive="false" />
+      <objectChange node="beacon02Right" visibilityActive="false" />
+    </designConfiguration>
+    <designConfiguration name="$l10n_r3dBeacon3" price="150">
+      <objectChange node="beacon09Left" visibilityActive="false" />
+      <objectChange node="beacon09Right" visibilityActive="false" />
+      <objectChange node="beacon10Left" visibilityActive="false" />
+      <objectChange node="beacon10Right" visibilityActive="false" />
+      <objectChange node="beacon02Left" visibilityActive="true" />
+      <objectChange node="beacon02Right" visibilityActive="true" />
+    </designConfiguration>
+  </designConfigurations>
+  <design2Configurations title="$l10n_r3dExhaust">
+    <design2Configuration name="$l10n_r3dEndrohr" price="0">
+      <objectChange node="FW_Endrohr" visibilityActive="true" visibilityInactive="false" />
+    </design2Configuration>
+    <design2Configuration name="$l10n_r3dHochrohr" price="0">
+      <objectChange node="FW_Hochrohr" visibilityActive="true" visibilityInactive="false" />
+    </design2Configuration>
+  </design2Configurations>
+  <design3Configurations title="$l10n_r3dAirFilter">
+    <design3Configuration name="$l10n_r3dAirStd" price="0" />
+    <design3Configuration name="$l10n_r3dAirRaised" price="0">
+      <objectChange node="FW_Luftfilter" visibilityActive="true" visibilityInactive="false" />
+    </design3Configuration>
+  </design3Configurations>
+  <dashboard>
+    <groups>
+      <group name="MOTOR_STARTING" electronicsStarting="true" />
+      <group name="MOTOR_ACTIVE" electronicsStarting="true" electronicsRunning="true" />
+      <group name="MOTOR_RUNNING" electronicsRunning="true" />
+    </groups>
+    <default>
+      <dashboard displayType="VISIBILITY" node="Lampentest" idleValue="0" groups="MOTOR_STARTING" />
+    </default>
+  </dashboard>
+  <animations>
+    <animation name="wiperFrontAnim" isKeyframe="true">
+      <part node="WischerLinks" startTime="0" endTime="1" startRot="0 0 0" endRot="0 0 -100" />
+      <part node="WischerRechts" startTime="0" endTime="1" startRot="0 0 0" endRot="0 0 -100" />
+      <sound template="wiper1" startTime="0" endTime="1" direction="1" linkNode="WischerLinks" volumeScale="1.5" pitchScale="0.9" fadeOut="0.1" />
+      <sound template="wiper2" startTime="0" endTime="1" direction="-1" linkNode="WischerLinks" volumeScale="1.5" pitchScale="0.9" fadeOut="0.1" />
+    </animation>
+    <animation name="tipAnimationRear">
+      <part node="lockRear" startTime="0" endTime="0.6" startRot="0 0 0" endRot="-108 0 0" />
+      <part node="Rear" startTime="0.6" endTime="6" startRot="0 0 0" endRot="57 0 0" />
+      <part node="tipRear" startTime="0.6" endTime="0.95625" startRot="-0 0 0" endRot="-0.1204834 0 0" />
+      <part node="Ram" startTime="0.6" endTime="0.95625" startRot="3.167883e-15 0 -0" endRot="-0.03070234 0 -0" />
+      <part node="Tube1" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0007527717 0" />
+      <part node="Tube2" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0007527717 0" />
+      <part node="Tube3" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0007527717 0" />
+      <part node="Tube4" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0007527717 0" />
+      <part node="Tube5" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0007527717 0" />
+      <part node="tipRear" startTime="0.95625" endTime="1.3125" startRot="-0.1204834 0 0" endRot="-0.4716797 0 0" />
+      <part node="Ram" startTime="0.95625" endTime="1.3125" startRot="-0.03070234 0 -0" endRot="-0.1226514 0 -0" />
+      <part node="Tube1" startTime="0.95625" endTime="1.3125" startTrans="0 0.0007527717 0" endTrans="0 0.002946529 0" />
+      <part node="Tube2" startTime="0.95625" endTime="1.3125" startTrans="0 0.0007527717 0" endTrans="0 0.002946529 0" />
+      <part node="Tube3" startTime="0.95625" endTime="1.3125" startTrans="0 0.0007527717 0" endTrans="0 0.002946529 0" />
+      <part node="Tube4" startTime="0.95625" endTime="1.3125" startTrans="0 0.0007527717 0" endTrans="0 0.002946529 0" />
+      <part node="Tube5" startTime="0.95625" endTime="1.3125" startTrans="0 0.0007527717 0" endTrans="0 0.002946529 0" />
+      <part node="tipRear" startTime="1.3125" endTime="1.66875" startRot="-0.4716797 0 0" endRot="-1.038208 0 0" />
+      <part node="Ram" startTime="1.3125" endTime="1.66875" startRot="-0.1226514 0 -0" endRot="-0.2782135 0 -0" />
+      <part node="Tube1" startTime="1.3125" endTime="1.66875" startTrans="0 0.002946529 0" endTrans="0 0.006483748 0" />
+      <part node="Tube2" startTime="1.3125" endTime="1.66875" startTrans="0 0.002946529 0" endTrans="0 0.006483748 0" />
+      <part node="Tube3" startTime="1.3125" endTime="1.66875" startTrans="0 0.002946529 0" endTrans="0 0.006483748 0" />
+      <part node="Tube4" startTime="1.3125" endTime="1.66875" startTrans="0 0.002946529 0" endTrans="0 0.006483748 0" />
+      <part node="Tube5" startTime="1.3125" endTime="1.66875" startTrans="0 0.002946529 0" endTrans="0 0.006483748 0" />
+      <part node="tipRear" startTime="1.66875" endTime="2.025" startRot="-1.038208 0 0" endRot="-1.804688 0 0" />
+      <part node="Ram" startTime="1.66875" endTime="2.025" startRot="-0.2782135 0 -0" endRot="-0.5015524 0 -0" />
+      <part node="Tube1" startTime="1.66875" endTime="2.025" startTrans="0 0.006483748 0" endTrans="0 0.01126601 0" />
+      <part node="Tube2" startTime="1.66875" endTime="2.025" startTrans="0 0.006483748 0" endTrans="0 0.01126601 0" />
+      <part node="Tube3" startTime="1.66875" endTime="2.025" startTrans="0 0.006483748 0" endTrans="0 0.01126601 0" />
+      <part node="Tube4" startTime="1.66875" endTime="2.025" startTrans="0 0.006483748 0" endTrans="0 0.01126601 0" />
+      <part node="Tube5" startTime="1.66875" endTime="2.025" startTrans="0 0.006483748 0" endTrans="0 0.01126601 0" />
+      <part node="tipRear" startTime="2.025" endTime="2.38125" startRot="-1.804688 0 0" endRot="-2.755737 0 0" />
+      <part node="Ram" startTime="2.025" endTime="2.38125" startRot="-0.5015524 0 -0" endRot="-0.796743 0 -0" />
+      <part node="Tube1" startTime="2.025" endTime="2.38125" startTrans="0 0.01126601 0" endTrans="0 0.01719397 0" />
+      <part node="Tube2" startTime="2.025" endTime="2.38125" startTrans="0 0.01126601 0" endTrans="0 0.01719397 0" />
+      <part node="Tube3" startTime="2.025" endTime="2.38125" startTrans="0 0.01126601 0" endTrans="0 0.01719397 0" />
+      <part node="Tube4" startTime="2.025" endTime="2.38125" startTrans="0 0.01126601 0" endTrans="0 0.01719397 0" />
+      <part node="Tube5" startTime="2.025" endTime="2.38125" startTrans="0 0.01126601 0" endTrans="0 0.01719397 0" />
+      <part node="tipRear" startTime="2.38125" endTime="2.7375" startRot="-2.755737 0 0" endRot="-3.875977 0 0" />
+      <part node="Ram" startTime="2.38125" endTime="2.7375" startRot="-0.796743 0 -0" endRot="-1.166448 0 -0" />
+      <part node="Tube1" startTime="2.38125" endTime="2.7375" startTrans="0 0.01719397 0" endTrans="0 0.02416743 0" />
+      <part node="Tube2" startTime="2.38125" endTime="2.7375" startTrans="0 0.01719397 0" endTrans="0 0.02416743 0" />
+      <part node="Tube3" startTime="2.38125" endTime="2.7375" startTrans="0 0.01719397 0" endTrans="0 0.02416743 0" />
+      <part node="Tube4" startTime="2.38125" endTime="2.7375" startTrans="0 0.01719397 0" endTrans="0 0.02416743 0" />
+      <part node="Tube5" startTime="2.38125" endTime="2.7375" startTrans="0 0.01719397 0" endTrans="0 0.02416743 0" />
+      <part node="tipRear" startTime="2.7375" endTime="3.09375" startRot="-3.875977 0 0" endRot="-5.150024 0 0" />
+      <part node="Ram" startTime="2.7375" endTime="3.09375" startRot="-1.166448 0 -0" endRot="-1.611255 0 -0" />
+      <part node="Tube1" startTime="2.7375" endTime="3.09375" startTrans="0 0.02416743 0" endTrans="0 0.03208532 0" />
+      <part node="Tube2" startTime="2.7375" endTime="3.09375" startTrans="0 0.02416743 0" endTrans="0 0.03208532 0" />
+      <part node="Tube3" startTime="2.7375" endTime="3.09375" startTrans="0 0.02416743 0" endTrans="0 0.03208532 0" />
+      <part node="Tube4" startTime="2.7375" endTime="3.09375" startTrans="0 0.02416743 0" endTrans="0 0.03208532 0" />
+      <part node="Tube5" startTime="2.7375" endTime="3.09375" startTrans="0 0.02416743 0" endTrans="0 0.03208532 0" />
+      <part node="tipRear" startTime="3.09375" endTime="3.45" startRot="-5.150024 0 0" endRot="-6.5625 0 0" />
+      <part node="Ram" startTime="3.09375" endTime="3.45" startRot="-1.611255 0 -0" endRot="-2.129556 0 -0" />
+      <part node="Tube1" startTime="3.09375" endTime="3.45" startTrans="0 0.03208532 0" endTrans="0 0.04084586 0" />
+      <part node="Tube2" startTime="3.09375" endTime="3.45" startTrans="0 0.03208532 0" endTrans="0 0.04084586 0" />
+      <part node="Tube3" startTime="3.09375" endTime="3.45" startTrans="0 0.03208532 0" endTrans="0 0.04084586 0" />
+      <part node="Tube4" startTime="3.09375" endTime="3.45" startTrans="0 0.03208532 0" endTrans="0 0.04084586 0" />
+      <part node="Tube5" startTime="3.09375" endTime="3.45" startTrans="0 0.03208532 0" endTrans="0 0.04084586 0" />
+      <part node="tipRear" startTime="3.45" endTime="3.80625" startRot="-6.5625 0 0" endRot="-8.098022 0 0" />
+      <part node="Ram" startTime="3.45" endTime="3.80625" startRot="-2.129556 0 -0" endRot="-2.717759 0 -0" />
+      <part node="Tube1" startTime="3.45" endTime="3.80625" startTrans="0 0.04084586 0" endTrans="0 0.05034669 0" />
+      <part node="Tube2" startTime="3.45" endTime="3.80625" startTrans="0 0.04084586 0" endTrans="0 0.05034669 0" />
+      <part node="Tube3" startTime="3.45" endTime="3.80625" startTrans="0 0.04084586 0" endTrans="0 0.05034669 0" />
+      <part node="Tube4" startTime="3.45" endTime="3.80625" startTrans="0 0.04084586 0" endTrans="0 0.05034669 0" />
+      <part node="Tube5" startTime="3.45" endTime="3.80625" startTrans="0 0.04084586 0" endTrans="0 0.05034669 0" />
+      <part node="tipRear" startTime="3.80625" endTime="4.1625" startRot="-8.098022 0 0" endRot="-9.741211 0 0" />
+      <part node="Ram" startTime="3.80625" endTime="4.1625" startRot="-2.717759 0 -0" endRot="-3.370661 0 -0" />
+      <part node="Tube1" startTime="3.80625" endTime="4.1625" startTrans="0 0.05034669 0" endTrans="0 0.0604851 0" />
+      <part node="Tube2" startTime="3.80625" endTime="4.1625" startTrans="0 0.05034669 0" endTrans="0 0.0604851 0" />
+      <part node="Tube3" startTime="3.80625" endTime="4.1625" startTrans="0 0.05034669 0" endTrans="0 0.0604851 0" />
+      <part node="Tube4" startTime="3.80625" endTime="4.1625" startTrans="0 0.05034669 0" endTrans="0 0.0604851 0" />
+      <part node="Tube5" startTime="3.80625" endTime="4.1625" startTrans="0 0.05034669 0" endTrans="0 0.0604851 0" />
+      <part node="tipRear" startTime="4.1625" endTime="4.51875" startRot="-9.741211 0 0" endRot="-11.47668 0 0" />
+      <part node="Ram" startTime="4.1625" endTime="4.51875" startRot="-3.370661 0 -0" endRot="-4.081845 0 -0" />
+      <part node="Tube1" startTime="4.1625" endTime="4.51875" startTrans="0 0.0604851 0" endTrans="0 0.07115828 0" />
+      <part node="Tube2" startTime="4.1625" endTime="4.51875" startTrans="0 0.0604851 0" endTrans="0 0.07115828 0" />
+      <part node="Tube3" startTime="4.1625" endTime="4.51875" startTrans="0 0.0604851 0" endTrans="0 0.07115828 0" />
+      <part node="Tube4" startTime="4.1625" endTime="4.51875" startTrans="0 0.0604851 0" endTrans="0 0.07115828 0" />
+      <part node="Tube5" startTime="4.1625" endTime="4.51875" startTrans="0 0.0604851 0" endTrans="0 0.07115828 0" />
+      <part node="tipRear" startTime="4.51875" endTime="4.875" startRot="-11.47668 0 0" endRot="-13.28906 0 0" />
+      <part node="Ram" startTime="4.51875" endTime="4.875" startRot="-4.081845 0 -0" endRot="-4.844037 0 -0" />
+      <part node="Tube1" startTime="4.51875" endTime="4.875" startTrans="0 0.07115828 0" endTrans="0 0.08226358 0" />
+      <part node="Tube2" startTime="4.51875" endTime="4.875" startTrans="0 0.07115828 0" endTrans="0 0.08226358 0" />
+      <part node="Tube3" startTime="4.51875" endTime="4.875" startTrans="0 0.07115828 0" endTrans="0 0.08226358 0" />
+      <part node="Tube4" startTime="4.51875" endTime="4.875" startTrans="0 0.07115828 0" endTrans="0 0.08226358 0" />
+      <part node="Tube5" startTime="4.51875" endTime="4.875" startTrans="0 0.07115828 0" endTrans="0 0.08226358 0" />
+      <part node="tipRear" startTime="4.875" endTime="5.23125" startRot="-13.28906 0 0" endRot="-15.16296 0 0" />
+      <part node="Ram" startTime="4.875" endTime="5.23125" startRot="-4.844037 0 -0" endRot="-5.649393 0 -0" />
+      <part node="Tube1" startTime="4.875" endTime="5.23125" startTrans="0 0.08226358 0" endTrans="0 0.09369886 0" />
+      <part node="Tube2" startTime="4.875" endTime="5.23125" startTrans="0 0.08226358 0" endTrans="0 0.09369886 0" />
+      <part node="Tube3" startTime="4.875" endTime="5.23125" startTrans="0 0.08226358 0" endTrans="0 0.09369886 0" />
+      <part node="Tube4" startTime="4.875" endTime="5.23125" startTrans="0 0.08226358 0" endTrans="0 0.09369886 0" />
+      <part node="Tube5" startTime="4.875" endTime="5.23125" startTrans="0 0.08226358 0" endTrans="0 0.09369886 0" />
+      <part node="tipRear" startTime="5.23125" endTime="5.5875" startRot="-15.16296 0 0" endRot="-17.08301 0 0" />
+      <part node="Ram" startTime="5.23125" endTime="5.5875" startRot="-5.649393 0 -0" endRot="-6.489717 0 -0" />
+      <part node="Tube1" startTime="5.23125" endTime="5.5875" startTrans="0 0.09369886 0" endTrans="0 0.1053628 0" />
+      <part node="Tube2" startTime="5.23125" endTime="5.5875" startTrans="0 0.09369886 0" endTrans="0 0.1053628 0" />
+      <part node="Tube3" startTime="5.23125" endTime="5.5875" startTrans="0 0.09369886 0" endTrans="0 0.1053628 0" />
+      <part node="Tube4" startTime="5.23125" endTime="5.5875" startTrans="0 0.09369886 0" endTrans="0 0.1053628 0" />
+      <part node="Tube5" startTime="5.23125" endTime="5.5875" startTrans="0 0.09369886 0" endTrans="0 0.1053628 0" />
+      <part node="tipRear" startTime="5.5875" endTime="5.94375" startRot="-17.08301 0 0" endRot="-19.03381 0 0" />
+      <part node="Ram" startTime="5.5875" endTime="5.94375" startRot="-6.489717 0 -0" endRot="-7.356617 0 -0" />
+      <part node="Tube1" startTime="5.5875" endTime="5.94375" startTrans="0 0.1053628 0" endTrans="0 0.1171553 0" />
+      <part node="Tube2" startTime="5.5875" endTime="5.94375" startTrans="0 0.1053628 0" endTrans="0 0.1171553 0" />
+      <part node="Tube3" startTime="5.5875" endTime="5.94375" startTrans="0 0.1053628 0" endTrans="0 0.1171553 0" />
+      <part node="Tube4" startTime="5.5875" endTime="5.94375" startTrans="0 0.1053628 0" endTrans="0 0.1171553 0" />
+      <part node="Tube5" startTime="5.5875" endTime="5.94375" startTrans="0 0.1053628 0" endTrans="0 0.1171553 0" />
+      <part node="tipRear" startTime="5.94375" endTime="6.3" startRot="-19.03381 0 0" endRot="-21 0 0" />
+      <part node="Ram" startTime="5.94375" endTime="6.3" startRot="-7.356617 0 -0" endRot="-8.241611 0 -0" />
+      <part node="Tube1" startTime="5.94375" endTime="6.3" startTrans="0 0.1171553 0" endTrans="0 0.1289776 0" />
+      <part node="Tube2" startTime="5.94375" endTime="6.3" startTrans="0 0.1171553 0" endTrans="0 0.1289776 0" />
+      <part node="Tube3" startTime="5.94375" endTime="6.3" startTrans="0 0.1171553 0" endTrans="0 0.1289776 0" />
+      <part node="Tube4" startTime="5.94375" endTime="6.3" startTrans="0 0.1171553 0" endTrans="0 0.1289776 0" />
+      <part node="Tube5" startTime="5.94375" endTime="6.3" startTrans="0 0.1171553 0" endTrans="0 0.1289776 0" />
+      <part node="tipRear" startTime="6.3" endTime="6.65625" startRot="-21 0 0" endRot="-22.96619 0 0" />
+      <part node="Ram" startTime="6.3" endTime="6.65625" startRot="-8.241611 0 -0" endRot="-9.136196 0 -0" />
+      <part node="Tube1" startTime="6.3" endTime="6.65625" startTrans="0 0.1289776 0" endTrans="0 0.140733 0" />
+      <part node="Tube2" startTime="6.3" endTime="6.65625" startTrans="0 0.1289776 0" endTrans="0 0.140733 0" />
+      <part node="Tube3" startTime="6.3" endTime="6.65625" startTrans="0 0.1289776 0" endTrans="0 0.140733 0" />
+      <part node="Tube4" startTime="6.3" endTime="6.65625" startTrans="0 0.1289776 0" endTrans="0 0.140733 0" />
+      <part node="Tube5" startTime="6.3" endTime="6.65625" startTrans="0 0.1289776 0" endTrans="0 0.140733 0" />
+      <part node="tipRear" startTime="6.65625" endTime="7.0125" startRot="-22.96619 0 0" endRot="-24.91699 0 0" />
+      <part node="Ram" startTime="6.65625" endTime="7.0125" startRot="-9.136196 0 -0" endRot="-10.0319 0 -0" />
+      <part node="Tube1" startTime="6.65625" endTime="7.0125" startTrans="0 0.140733 0" endTrans="0 0.1523268 0" />
+      <part node="Tube2" startTime="6.65625" endTime="7.0125" startTrans="0 0.140733 0" endTrans="0 0.1523268 0" />
+      <part node="Tube3" startTime="6.65625" endTime="7.0125" startTrans="0 0.140733 0" endTrans="0 0.1523268 0" />
+      <part node="Tube4" startTime="6.65625" endTime="7.0125" startTrans="0 0.140733 0" endTrans="0 0.1523268 0" />
+      <part node="Tube5" startTime="6.65625" endTime="7.0125" startTrans="0 0.140733 0" endTrans="0 0.1523268 0" />
+      <part node="tipRear" startTime="7.0125" endTime="7.36875" startRot="-24.91699 0 0" endRot="-26.83704 0 0" />
+      <part node="Ram" startTime="7.0125" endTime="7.36875" startRot="-10.0319 0 -0" endRot="-10.92029 0 -0" />
+      <part node="Tube1" startTime="7.0125" endTime="7.36875" startTrans="0 0.1523268 0" endTrans="0 0.1636668 0" />
+      <part node="Tube2" startTime="7.0125" endTime="7.36875" startTrans="0 0.1523268 0" endTrans="0 0.1636668 0" />
+      <part node="Tube3" startTime="7.0125" endTime="7.36875" startTrans="0 0.1523268 0" endTrans="0 0.1636668 0" />
+      <part node="Tube4" startTime="7.0125" endTime="7.36875" startTrans="0 0.1523268 0" endTrans="0 0.1636668 0" />
+      <part node="Tube5" startTime="7.0125" endTime="7.36875" startTrans="0 0.1523268 0" endTrans="0 0.1636668 0" />
+      <part node="tipRear" startTime="7.36875" endTime="7.725" startRot="-26.83704 0 0" endRot="-28.71094 0 0" />
+      <part node="Ram" startTime="7.36875" endTime="7.725" startRot="-10.92029 0 -0" endRot="-11.793 0 -0" />
+      <part node="Tube1" startTime="7.36875" endTime="7.725" startTrans="0 0.1636668 0" endTrans="0 0.1746631 0" />
+      <part node="Tube2" startTime="7.36875" endTime="7.725" startTrans="0 0.1636668 0" endTrans="0 0.1746631 0" />
+      <part node="Tube3" startTime="7.36875" endTime="7.725" startTrans="0 0.1636668 0" endTrans="0 0.1746631 0" />
+      <part node="Tube4" startTime="7.36875" endTime="7.725" startTrans="0 0.1636668 0" endTrans="0 0.1746631 0" />
+      <part node="Tube5" startTime="7.36875" endTime="7.725" startTrans="0 0.1636668 0" endTrans="0 0.1746631 0" />
+      <part node="tipRear" startTime="7.725" endTime="8.08125" startRot="-28.71094 0 0" endRot="-30.52332 0 0" />
+      <part node="Ram" startTime="7.725" endTime="8.08125" startRot="-11.793 0 -0" endRot="-12.64176 0 -0" />
+      <part node="Tube1" startTime="7.725" endTime="8.08125" startTrans="0 0.1746631 0" endTrans="0 0.1852287 0" />
+      <part node="Tube2" startTime="7.725" endTime="8.08125" startTrans="0 0.1746631 0" endTrans="0 0.1852287 0" />
+      <part node="Tube3" startTime="7.725" endTime="8.08125" startTrans="0 0.1746631 0" endTrans="0 0.1852287 0" />
+      <part node="Tube4" startTime="7.725" endTime="8.08125" startTrans="0 0.1746631 0" endTrans="0 0.1852287 0" />
+      <part node="Tube5" startTime="7.725" endTime="8.08125" startTrans="0 0.1746631 0" endTrans="0 0.1852287 0" />
+      <part node="tipRear" startTime="8.08125" endTime="8.4375" startRot="-30.52332 0 0" endRot="-32.25879 0 0" />
+      <part node="Ram" startTime="8.08125" endTime="8.4375" startRot="-12.64176 0 -0" endRot="-13.45833 0 -0" />
+      <part node="Tube1" startTime="8.08125" endTime="8.4375" startTrans="0 0.1852287 0" endTrans="0 0.1952794 0" />
+      <part node="Tube2" startTime="8.08125" endTime="8.4375" startTrans="0 0.1852287 0" endTrans="0 0.1952794 0" />
+      <part node="Tube3" startTime="8.08125" endTime="8.4375" startTrans="0 0.1852287 0" endTrans="0 0.1952794 0" />
+      <part node="Tube4" startTime="8.08125" endTime="8.4375" startTrans="0 0.1852287 0" endTrans="0 0.1952794 0" />
+      <part node="Tube5" startTime="8.08125" endTime="8.4375" startTrans="0 0.1852287 0" endTrans="0 0.1952794 0" />
+      <part node="tipRear" startTime="8.4375" endTime="8.79375" startRot="-32.25879 0 0" endRot="-33.90198 0 0" />
+      <part node="Ram" startTime="8.4375" endTime="8.79375" startRot="-13.45833 0 -0" endRot="-14.23458 0 -0" />
+      <part node="Tube1" startTime="8.4375" endTime="8.79375" startTrans="0 0.1952794 0" endTrans="0 0.2047333 0" />
+      <part node="Tube2" startTime="8.4375" endTime="8.79375" startTrans="0 0.1952794 0" endTrans="0 0.2047333 0" />
+      <part node="Tube3" startTime="8.4375" endTime="8.79375" startTrans="0 0.1952794 0" endTrans="0 0.2047333 0" />
+      <part node="Tube4" startTime="8.4375" endTime="8.79375" startTrans="0 0.1952794 0" endTrans="0 0.2047333 0" />
+      <part node="Tube5" startTime="8.4375" endTime="8.79375" startTrans="0 0.1952794 0" endTrans="0 0.2047333 0" />
+      <part node="tipRear" startTime="8.79375" endTime="9.15" startRot="-33.90198 0 0" endRot="-35.4375 0 0" />
+      <part node="Ram" startTime="8.79375" endTime="9.15" startRot="-14.23458 0 -0" endRot="-14.96242 0 -0" />
+      <part node="Tube1" startTime="8.79375" endTime="9.15" startTrans="0 0.2047333 0" endTrans="0 0.2135113 0" />
+      <part node="Tube2" startTime="8.79375" endTime="9.15" startTrans="0 0.2047333 0" endTrans="0 0.2135113 0" />
+      <part node="Tube3" startTime="8.79375" endTime="9.15" startTrans="0 0.2047333 0" endTrans="0 0.2135113 0" />
+      <part node="Tube4" startTime="8.79375" endTime="9.15" startTrans="0 0.2047333 0" endTrans="0 0.2135113 0" />
+      <part node="Tube5" startTime="8.79375" endTime="9.15" startTrans="0 0.2047333 0" endTrans="0 0.2135113 0" />
+      <part node="tipRear" startTime="9.15" endTime="9.50625" startRot="-35.4375 0 0" endRot="-36.84998 0 0" />
+      <part node="Ram" startTime="9.15" endTime="9.50625" startRot="-14.96242 0 -0" endRot="-15.63386 0 -0" />
+      <part node="Tube1" startTime="9.15" endTime="9.50625" startTrans="0 0.2135113 0" endTrans="0 0.2215362 0" />
+      <part node="Tube2" startTime="9.15" endTime="9.50625" startTrans="0 0.2135113 0" endTrans="0 0.2215362 0" />
+      <part node="Tube3" startTime="9.15" endTime="9.50625" startTrans="0 0.2135113 0" endTrans="0 0.2215362 0" />
+      <part node="Tube4" startTime="9.15" endTime="9.50625" startTrans="0 0.2135113 0" endTrans="0 0.2215362 0" />
+      <part node="Tube5" startTime="9.15" endTime="9.50625" startTrans="0 0.2135113 0" endTrans="0 0.2215362 0" />
+      <part node="tipRear" startTime="9.50625" endTime="9.8625" startRot="-36.84998 0 0" endRot="-38.12402 0 0" />
+      <part node="Ram" startTime="9.50625" endTime="9.8625" startRot="-15.63386 0 -0" endRot="-16.24095 0 -0" />
+      <part node="Tube1" startTime="9.50625" endTime="9.8625" startTrans="0 0.2215362 0" endTrans="0 0.2287329 0" />
+      <part node="Tube2" startTime="9.50625" endTime="9.8625" startTrans="0 0.2215362 0" endTrans="0 0.2287329 0" />
+      <part node="Tube3" startTime="9.50625" endTime="9.8625" startTrans="0 0.2215362 0" endTrans="0 0.2287329 0" />
+      <part node="Tube4" startTime="9.50625" endTime="9.8625" startTrans="0 0.2215362 0" endTrans="0 0.2287329 0" />
+      <part node="Tube5" startTime="9.50625" endTime="9.8625" startTrans="0 0.2215362 0" endTrans="0 0.2287329 0" />
+      <part node="tipRear" startTime="9.8625" endTime="10.2188" startRot="-38.12402 0 0" endRot="-39.24426 0 0" />
+      <part node="Ram" startTime="9.8625" endTime="10.2188" startRot="-16.24095 0 -0" endRot="-16.7758 0 -0" />
+      <part node="Tube1" startTime="9.8625" endTime="10.2188" startTrans="0 0.2287329 0" endTrans="0 0.2350272 0" />
+      <part node="Tube2" startTime="9.8625" endTime="10.2188" startTrans="0 0.2287329 0" endTrans="0 0.2350272 0" />
+      <part node="Tube3" startTime="9.8625" endTime="10.2188" startTrans="0 0.2287329 0" endTrans="0 0.2350272 0" />
+      <part node="Tube4" startTime="9.8625" endTime="10.2188" startTrans="0 0.2287329 0" endTrans="0 0.2350272 0" />
+      <part node="Tube5" startTime="9.8625" endTime="10.2188" startTrans="0 0.2287329 0" endTrans="0 0.2350272 0" />
+      <part node="tipRear" startTime="10.2188" endTime="10.575" startRot="-39.24426 0 0" endRot="-40.19531 0 0" />
+      <part node="Ram" startTime="10.2188" endTime="10.575" startRot="-16.7758 0 -0" endRot="-17.23061 0 -0" />
+      <part node="Tube1" startTime="10.2188" endTime="10.575" startTrans="0 0.2350272 0" endTrans="0 0.2403458 0" />
+      <part node="Tube2" startTime="10.2188" endTime="10.575" startTrans="0 0.2350272 0" endTrans="0 0.2403458 0" />
+      <part node="Tube3" startTime="10.2188" endTime="10.575" startTrans="0 0.2350272 0" endTrans="0 0.2403458 0" />
+      <part node="Tube4" startTime="10.2188" endTime="10.575" startTrans="0 0.2350272 0" endTrans="0 0.2403458 0" />
+      <part node="Tube5" startTime="10.2188" endTime="10.575" startTrans="0 0.2350272 0" endTrans="0 0.2403458 0" />
+      <part node="tipRear" startTime="10.575" endTime="10.9313" startRot="-40.19531 0 0" endRot="-40.96179 0 0" />
+      <part node="Ram" startTime="10.575" endTime="10.9313" startRot="-17.23061 0 -0" endRot="-17.59761 0 -0" />
+      <part node="Tube1" startTime="10.575" endTime="10.9313" startTrans="0 0.2403458 0" endTrans="0 0.2446152 0" />
+      <part node="Tube2" startTime="10.575" endTime="10.9313" startTrans="0 0.2403458 0" endTrans="0 0.2446152 0" />
+      <part node="Tube3" startTime="10.575" endTime="10.9313" startTrans="0 0.2403458 0" endTrans="0 0.2446152 0" />
+      <part node="Tube4" startTime="10.575" endTime="10.9313" startTrans="0 0.2403458 0" endTrans="0 0.2446152 0" />
+      <part node="Tube5" startTime="10.575" endTime="10.9313" startTrans="0 0.2403458 0" endTrans="0 0.2446152 0" />
+      <part node="tipRear" startTime="10.9313" endTime="11.2875" startRot="-40.96179 0 0" endRot="-41.52832 0 0" />
+      <part node="Ram" startTime="10.9313" endTime="11.2875" startRot="-17.59761 0 -0" endRot="-17.86913 0 -0" />
+      <part node="Tube1" startTime="10.9313" endTime="11.2875" startTrans="0 0.2446152 0" endTrans="0 0.247761 0" />
+      <part node="Tube2" startTime="10.9313" endTime="11.2875" startTrans="0 0.2446152 0" endTrans="0 0.247761 0" />
+      <part node="Tube3" startTime="10.9313" endTime="11.2875" startTrans="0 0.2446152 0" endTrans="0 0.247761 0" />
+      <part node="Tube4" startTime="10.9313" endTime="11.2875" startTrans="0 0.2446152 0" endTrans="0 0.247761 0" />
+      <part node="Tube5" startTime="10.9313" endTime="11.2875" startTrans="0 0.2446152 0" endTrans="0 0.247761 0" />
+      <part node="tipRear" startTime="11.2875" endTime="11.6438" startRot="-41.52832 0 0" endRot="-41.87952 0 0" />
+      <part node="Ram" startTime="11.2875" endTime="11.6438" startRot="-17.86913 0 -0" endRot="-18.03756 0 -0" />
+      <part node="Tube1" startTime="11.2875" endTime="11.6438" startTrans="0 0.247761 0" endTrans="0 0.2497068 0" />
+      <part node="Tube2" startTime="11.2875" endTime="11.6438" startTrans="0 0.247761 0" endTrans="0 0.2497068 0" />
+      <part node="Tube3" startTime="11.2875" endTime="11.6438" startTrans="0 0.247761 0" endTrans="0 0.2497068 0" />
+      <part node="Tube4" startTime="11.2875" endTime="11.6438" startTrans="0 0.247761 0" endTrans="0 0.2497068 0" />
+      <part node="Tube5" startTime="11.2875" endTime="11.6438" startTrans="0 0.247761 0" endTrans="0 0.2497068 0" />
+      <part node="tipRear" startTime="11.6438" endTime="12" startRot="-41.87952 0 0" endRot="-42 0 0" />
+      <part node="Ram" startTime="11.6438" endTime="12" startRot="-18.03756 0 -0" endRot="-18.09536 0 -0" />
+      <part node="Tube1" startTime="11.6438" endTime="12" startTrans="0 0.2497068 0" endTrans="0 0.2503736 0" />
+      <part node="Tube2" startTime="11.6438" endTime="12" startTrans="0 0.2497068 0" endTrans="0 0.2503736 0" />
+      <part node="Tube3" startTime="11.6438" endTime="12" startTrans="0 0.2497068 0" endTrans="0 0.2503736 0" />
+      <part node="Tube4" startTime="11.6438" endTime="12" startTrans="0 0.2497068 0" endTrans="0 0.2503736 0" />
+      <part node="Tube5" startTime="11.6438" endTime="12" startTrans="0 0.2497068 0" endTrans="0 0.2503736 0" />
+      <part node="dischargeRear" startTime="0" endTime="4.2" startTipSideEmptyFactor="0.02" endTipSideEmptyFactor="0.02" />
+      <part node="effectsRear" startTime="0" endTime="4.2" startScale="0.12 1 1" endScale="0.12 1 1" />
+      <part node="dischargeRear" startTime="4.2" endTime="4.45" startTipSideEmptyFactor="0.02" endTipSideEmptyFactor="0.03928241" />
+      <part node="effectsRear" startTime="4.2" endTime="4.45" startScale="0.12 1 1" endScale="0.1373148 1 1" />
+      <part node="dischargeRear" startTime="4.45" endTime="4.7" startTipSideEmptyFactor="0.03928241" endTipSideEmptyFactor="0.09259259" />
+      <part node="effectsRear" startTime="4.45" endTime="4.7" startScale="0.1373148 1 1" endScale="0.1851852 1 1" />
+      <part node="dischargeRear" startTime="4.7" endTime="4.95" startTipSideEmptyFactor="0.09259259" endTipSideEmptyFactor="0.173125" />
+      <part node="effectsRear" startTime="4.7" endTime="4.95" startScale="0.1851852 1 1" endScale="0.2575 1 1" />
+      <part node="dischargeRear" startTime="4.95" endTime="5.2" startTipSideEmptyFactor="0.173125" endTipSideEmptyFactor="0.2740741" />
+      <part node="effectsRear" startTime="4.95" endTime="5.2" startScale="0.2575 1 1" endScale="0.3481481 1 1" />
+      <part node="dischargeRear" startTime="5.2" endTime="5.45" startTipSideEmptyFactor="0.2740741" endTipSideEmptyFactor="0.3886343" />
+      <part node="effectsRear" startTime="5.2" endTime="5.45" startScale="0.3481481 1 1" endScale="0.4510185 1 1" />
+      <part node="dischargeRear" startTime="5.45" endTime="5.7" startTipSideEmptyFactor="0.3886343" endTipSideEmptyFactor="0.51" />
+      <part node="effectsRear" startTime="5.45" endTime="5.7" startScale="0.4510185 1 1" endScale="0.56 1 1" />
+      <part node="dischargeRear" startTime="5.7" endTime="5.95" startTipSideEmptyFactor="0.51" endTipSideEmptyFactor="0.6313657" />
+      <part node="effectsRear" startTime="5.7" endTime="5.95" startScale="0.56 1 1" endScale="0.6689815 1 1" />
+      <part node="dischargeRear" startTime="5.95" endTime="6.2" startTipSideEmptyFactor="0.6313657" endTipSideEmptyFactor="0.7459259" />
+      <part node="effectsRear" startTime="5.95" endTime="6.2" startScale="0.6689815 1 1" endScale="0.7718519 1 1" />
+      <part node="dischargeRear" startTime="6.2" endTime="6.45" startTipSideEmptyFactor="0.7459259" endTipSideEmptyFactor="0.846875" />
+      <part node="effectsRear" startTime="6.2" endTime="6.45" startScale="0.7718519 1 1" endScale="0.8625 1 1" />
+      <part node="dischargeRear" startTime="6.45" endTime="6.7" startTipSideEmptyFactor="0.846875" endTipSideEmptyFactor="0.9274074" />
+      <part node="effectsRear" startTime="6.45" endTime="6.7" startScale="0.8625 1 1" endScale="0.9348148 1 1" />
+      <part node="dischargeRear" startTime="6.7" endTime="6.95" startTipSideEmptyFactor="0.9274074" endTipSideEmptyFactor="0.9807176" />
+      <part node="effectsRear" startTime="6.7" endTime="6.95" startScale="0.9348148 1 1" endScale="0.9826852 1 1" />
+      <part node="dischargeRear" startTime="6.95" endTime="7.2" startTipSideEmptyFactor="0.9807176" endTipSideEmptyFactor="1" />
+      <part node="effectsRear" startTime="6.95" endTime="7.2" startScale="0.9826852 1 1" endScale="1 1 1" />
+      <sound template="hydraulicOpen05" direction="1" startTime="0.01" endTime="11.99" fadeIn="0.1" fadeOut="0.1" />
+      <sound template="hydraulicClose02" direction="-1" startTime="0.01" endTime="11.99" fadeIn="0.1" fadeOut="0.1" />
+      <sound template="clackVar2" direction="1" startTime="0.05" />
+      <sound template="cylinderPunch" direction="1" startTime="11.98" />
+      <sound template="trailerCloseImpact_01" direction="-1" startTime="0.12" pitchScale="0.85" />
+      <sound template="latchSmall" direction="-1" startTime="0.02" />
+    </animation>
+    <animation name="tipAnimationLeft">
+      <part node="lockLeft" startTime="0" endTime="0.6" startRot="0 0 0" endRot="0 0 -108" />
+      <part node="Left" startTime="0.6" endTime="6" startRot="0 0 0" endRot="0 0 57" />
+      <part node="tipLeft" startTime="0.6" endTime="0.95625" startRot="0 0 -0" endRot="0 0 -0.1204834" />
+      <part node="Ram" startTime="0.6" endTime="0.95625" startRot="0 0 -0" endRot="0 0 -0.030626" />
+      <part node="Tube1" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0004920206 0" />
+      <part node="Tube2" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0004920206 0" />
+      <part node="Tube3" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0004920206 0" />
+      <part node="Tube4" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0004920206 0" />
+      <part node="Tube5" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0004920206 0" />
+      <part node="tipLeft" startTime="0.95625" endTime="1.3125" startRot="0 0 -0.1204834" endRot="0 0 -0.4716797" />
+      <part node="Ram" startTime="0.95625" endTime="1.3125" startRot="0 0 -0.030626" endRot="0 0 -0.1215222" />
+      <part node="Tube1" startTime="0.95625" endTime="1.3125" startTrans="0 0.0004920206 0" endTrans="0 0.001925721 0" />
+      <part node="Tube2" startTime="0.95625" endTime="1.3125" startTrans="0 0.0004920206 0" endTrans="0 0.001925721 0" />
+      <part node="Tube3" startTime="0.95625" endTime="1.3125" startTrans="0 0.0004920206 0" endTrans="0 0.001925721 0" />
+      <part node="Tube4" startTime="0.95625" endTime="1.3125" startTrans="0 0.0004920206 0" endTrans="0 0.001925721 0" />
+      <part node="Tube5" startTime="0.95625" endTime="1.3125" startTrans="0 0.0004920206 0" endTrans="0 0.001925721 0" />
+      <part node="tipLeft" startTime="1.3125" endTime="1.66875" startRot="0 0 -0.4716797" endRot="0 0 -1.038208" />
+      <part node="Ram" startTime="1.3125" endTime="1.66875" startRot="0 0 -0.1215222" endRot="0 0 -0.2730409" />
+      <part node="Tube1" startTime="1.3125" endTime="1.66875" startTrans="0 0.001925721 0" endTrans="0 0.004236901 0" />
+      <part node="Tube2" startTime="1.3125" endTime="1.66875" startTrans="0 0.001925721 0" endTrans="0 0.004236901 0" />
+      <part node="Tube3" startTime="1.3125" endTime="1.66875" startTrans="0 0.001925721 0" endTrans="0 0.004236901 0" />
+      <part node="Tube4" startTime="1.3125" endTime="1.66875" startTrans="0 0.001925721 0" endTrans="0 0.004236901 0" />
+      <part node="Tube5" startTime="1.3125" endTime="1.66875" startTrans="0 0.001925721 0" endTrans="0 0.004236901 0" />
+      <part node="tipLeft" startTime="1.66875" endTime="2.025" startRot="0 0 -1.038208" endRot="0 0 -1.804688" />
+      <part node="Ram" startTime="1.66875" endTime="2.025" startRot="0 0 -0.2730409" endRot="0 0 -0.4870267" />
+      <part node="Tube1" startTime="1.66875" endTime="2.025" startTrans="0 0.004236901 0" endTrans="0 0.007360547 0" />
+      <part node="Tube2" startTime="1.66875" endTime="2.025" startTrans="0 0.004236901 0" endTrans="0 0.007360547 0" />
+      <part node="Tube3" startTime="1.66875" endTime="2.025" startTrans="0 0.004236901 0" endTrans="0 0.007360547 0" />
+      <part node="Tube4" startTime="1.66875" endTime="2.025" startTrans="0 0.004236901 0" endTrans="0 0.007360547 0" />
+      <part node="Tube5" startTime="1.66875" endTime="2.025" startTrans="0 0.004236901 0" endTrans="0 0.007360547 0" />
+      <part node="tipLeft" startTime="2.025" endTime="2.38125" startRot="0 0 -1.804688" endRot="0 0 -2.755737" />
+      <part node="Ram" startTime="2.025" endTime="2.38125" startRot="0 0 -0.4870267" endRot="0 0 -0.7656994" />
+      <part node="Tube1" startTime="2.025" endTime="2.38125" startTrans="0 0.007360547 0" endTrans="0 0.01123088 0" />
+      <part node="Tube2" startTime="2.025" endTime="2.38125" startTrans="0 0.007360547 0" endTrans="0 0.01123088 0" />
+      <part node="Tube3" startTime="2.025" endTime="2.38125" startTrans="0 0.007360547 0" endTrans="0 0.01123088 0" />
+      <part node="Tube4" startTime="2.025" endTime="2.38125" startTrans="0 0.007360547 0" endTrans="0 0.01123088 0" />
+      <part node="Tube5" startTime="2.025" endTime="2.38125" startTrans="0 0.007360547 0" endTrans="0 0.01123088 0" />
+      <part node="tipLeft" startTime="2.38125" endTime="2.7375" startRot="0 0 -2.755737" endRot="0 0 -3.875977" />
+      <part node="Ram" startTime="2.38125" endTime="2.7375" startRot="0 0 -0.7656994" endRot="0 0 -1.110754" />
+      <part node="Tube1" startTime="2.38125" endTime="2.7375" startTrans="0 0.01123088 0" endTrans="0 0.01578142 0" />
+      <part node="Tube2" startTime="2.38125" endTime="2.7375" startTrans="0 0.01123088 0" endTrans="0 0.01578142 0" />
+      <part node="Tube3" startTime="2.38125" endTime="2.7375" startTrans="0 0.01123088 0" endTrans="0 0.01578142 0" />
+      <part node="Tube4" startTime="2.38125" endTime="2.7375" startTrans="0 0.01123088 0" endTrans="0 0.01578142 0" />
+      <part node="Tube5" startTime="2.38125" endTime="2.7375" startTrans="0 0.01123088 0" endTrans="0 0.01578142 0" />
+      <part node="tipLeft" startTime="2.7375" endTime="3.09375" startRot="0 0 -3.875977" endRot="0 0 -5.150024" />
+      <part node="Ram" startTime="2.7375" endTime="3.09375" startRot="0 0 -1.110754" endRot="0 0 -1.522767" />
+      <part node="Tube1" startTime="2.7375" endTime="3.09375" startTrans="0 0.01578142 0" endTrans="0 0.02094507 0" />
+      <part node="Tube2" startTime="2.7375" endTime="3.09375" startTrans="0 0.01578142 0" endTrans="0 0.02094507 0" />
+      <part node="Tube3" startTime="2.7375" endTime="3.09375" startTrans="0 0.01578142 0" endTrans="0 0.02094507 0" />
+      <part node="Tube4" startTime="2.7375" endTime="3.09375" startTrans="0 0.01578142 0" endTrans="0 0.02094507 0" />
+      <part node="Tube5" startTime="2.7375" endTime="3.09375" startTrans="0 0.01578142 0" endTrans="0 0.02094507 0" />
+      <part node="tipLeft" startTime="3.09375" endTime="3.45" startRot="0 0 -5.150024" endRot="0 0 -6.5625" />
+      <part node="Ram" startTime="3.09375" endTime="3.45" startRot="0 0 -1.522767" endRot="0 0 -2.000894" />
+      <part node="Tube1" startTime="3.09375" endTime="3.45" startTrans="0 0.02094507 0" endTrans="0 0.02665419 0" />
+      <part node="Tube2" startTime="3.09375" endTime="3.45" startTrans="0 0.02094507 0" endTrans="0 0.02665419 0" />
+      <part node="Tube3" startTime="3.09375" endTime="3.45" startTrans="0 0.02094507 0" endTrans="0 0.02665419 0" />
+      <part node="Tube4" startTime="3.09375" endTime="3.45" startTrans="0 0.02094507 0" endTrans="0 0.02665419 0" />
+      <part node="Tube5" startTime="3.09375" endTime="3.45" startTrans="0 0.02094507 0" endTrans="0 0.02665419 0" />
+      <part node="tipLeft" startTime="3.45" endTime="3.80625" startRot="0 0 -6.5625" endRot="0 0 -8.098022" />
+      <part node="Ram" startTime="3.45" endTime="3.80625" startRot="0 0 -2.000894" endRot="0 0 -2.542814" />
+      <part node="Tube1" startTime="3.45" endTime="3.80625" startTrans="0 0.02665419 0" endTrans="0 0.03284081 0" />
+      <part node="Tube2" startTime="3.45" endTime="3.80625" startTrans="0 0.02665419 0" endTrans="0 0.03284081 0" />
+      <part node="Tube3" startTime="3.45" endTime="3.80625" startTrans="0 0.02665419 0" endTrans="0 0.03284081 0" />
+      <part node="Tube4" startTime="3.45" endTime="3.80625" startTrans="0 0.02665419 0" endTrans="0 0.03284081 0" />
+      <part node="Tube5" startTime="3.45" endTime="3.80625" startTrans="0 0.02665419 0" endTrans="0 0.03284081 0" />
+      <part node="tipLeft" startTime="3.80625" endTime="4.1625" startRot="0 0 -8.098022" endRot="0 0 -9.741211" />
+      <part node="Ram" startTime="3.80625" endTime="4.1625" startRot="0 0 -2.542814" endRot="0 0 -3.144824" />
+      <part node="Tube1" startTime="3.80625" endTime="4.1625" startTrans="0 0.03284081 0" endTrans="0 0.03943678 0" />
+      <part node="Tube2" startTime="3.80625" endTime="4.1625" startTrans="0 0.03284081 0" endTrans="0 0.03943678 0" />
+      <part node="Tube3" startTime="3.80625" endTime="4.1625" startTrans="0 0.03284081 0" endTrans="0 0.03943678 0" />
+      <part node="Tube4" startTime="3.80625" endTime="4.1625" startTrans="0 0.03284081 0" endTrans="0 0.03943678 0" />
+      <part node="Tube5" startTime="3.80625" endTime="4.1625" startTrans="0 0.03284081 0" endTrans="0 0.03943678 0" />
+      <part node="tipLeft" startTime="4.1625" endTime="4.51875" startRot="0 0 -9.741211" endRot="0 0 -11.47668" />
+      <part node="Ram" startTime="4.1625" endTime="4.51875" startRot="0 0 -3.144824" endRot="0 0 -3.80203" />
+      <part node="Tube1" startTime="4.1625" endTime="4.51875" startTrans="0 0.03943678 0" endTrans="0 0.04637396 0" />
+      <part node="Tube2" startTime="4.1625" endTime="4.51875" startTrans="0 0.03943678 0" endTrans="0 0.04637396 0" />
+      <part node="Tube3" startTime="4.1625" endTime="4.51875" startTrans="0 0.03943678 0" endTrans="0 0.04637396 0" />
+      <part node="Tube4" startTime="4.1625" endTime="4.51875" startTrans="0 0.03943678 0" endTrans="0 0.04637396 0" />
+      <part node="Tube5" startTime="4.1625" endTime="4.51875" startTrans="0 0.03943678 0" endTrans="0 0.04637396 0" />
+      <part node="tipLeft" startTime="4.51875" endTime="4.875" startRot="0 0 -11.47668" endRot="0 0 -13.28906" />
+      <part node="Ram" startTime="4.51875" endTime="4.875" startRot="0 0 -3.80203" endRot="0 0 -4.508559" />
+      <part node="Tube1" startTime="4.51875" endTime="4.875" startTrans="0 0.04637396 0" endTrans="0 0.05358451 0" />
+      <part node="Tube2" startTime="4.51875" endTime="4.875" startTrans="0 0.04637396 0" endTrans="0 0.05358451 0" />
+      <part node="Tube3" startTime="4.51875" endTime="4.875" startTrans="0 0.04637396 0" endTrans="0 0.05358451 0" />
+      <part node="Tube4" startTime="4.51875" endTime="4.875" startTrans="0 0.04637396 0" endTrans="0 0.05358451 0" />
+      <part node="Tube5" startTime="4.51875" endTime="4.875" startTrans="0 0.04637396 0" endTrans="0 0.05358451 0" />
+      <part node="tipLeft" startTime="4.875" endTime="5.23125" startRot="0 0 -13.28906" endRot="0 0 -15.16296" />
+      <part node="Ram" startTime="4.875" endTime="5.23125" startRot="0 0 -4.508559" endRot="0 0 -5.257781" />
+      <part node="Tube1" startTime="4.875" endTime="5.23125" startTrans="0 0.05358451 0" endTrans="0 0.0610011 0" />
+      <part node="Tube2" startTime="4.875" endTime="5.23125" startTrans="0 0.05358451 0" endTrans="0 0.0610011 0" />
+      <part node="Tube3" startTime="4.875" endTime="5.23125" startTrans="0 0.05358451 0" endTrans="0 0.0610011 0" />
+      <part node="Tube4" startTime="4.875" endTime="5.23125" startTrans="0 0.05358451 0" endTrans="0 0.0610011 0" />
+      <part node="Tube5" startTime="4.875" endTime="5.23125" startTrans="0 0.05358451 0" endTrans="0 0.0610011 0" />
+      <part node="tipLeft" startTime="5.23125" endTime="5.5875" startRot="0 0 -15.16296" endRot="0 0 -17.08301" />
+      <part node="Ram" startTime="5.23125" endTime="5.5875" startRot="0 0 -5.257781" endRot="0 0 -6.042498" />
+      <part node="Tube1" startTime="5.23125" endTime="5.5875" startTrans="0 0.0610011 0" endTrans="0 0.06855717 0" />
+      <part node="Tube2" startTime="5.23125" endTime="5.5875" startTrans="0 0.0610011 0" endTrans="0 0.06855717 0" />
+      <part node="Tube3" startTime="5.23125" endTime="5.5875" startTrans="0 0.0610011 0" endTrans="0 0.06855717 0" />
+      <part node="Tube4" startTime="5.23125" endTime="5.5875" startTrans="0 0.0610011 0" endTrans="0 0.06855717 0" />
+      <part node="Tube5" startTime="5.23125" endTime="5.5875" startTrans="0 0.0610011 0" endTrans="0 0.06855717 0" />
+      <part node="tipLeft" startTime="5.5875" endTime="5.94375" startRot="0 0 -17.08301" endRot="0 0 -19.03381" />
+      <part node="Ram" startTime="5.5875" endTime="5.94375" startRot="0 0 -6.042498" endRot="0 0 -6.855105" />
+      <part node="Tube1" startTime="5.5875" endTime="5.94375" startTrans="0 0.06855717 0" endTrans="0 0.07618719 0" />
+      <part node="Tube2" startTime="5.5875" endTime="5.94375" startTrans="0 0.06855717 0" endTrans="0 0.07618719 0" />
+      <part node="Tube3" startTime="5.5875" endTime="5.94375" startTrans="0 0.06855717 0" endTrans="0 0.07618719 0" />
+      <part node="Tube4" startTime="5.5875" endTime="5.94375" startTrans="0 0.06855717 0" endTrans="0 0.07618719 0" />
+      <part node="Tube5" startTime="5.5875" endTime="5.94375" startTrans="0 0.06855717 0" endTrans="0 0.07618719 0" />
+      <part node="tipLeft" startTime="5.94375" endTime="6.3" startRot="0 0 -19.03381" endRot="0 0 -21" />
+      <part node="Ram" startTime="5.94375" endTime="6.3" startRot="0 0 -6.855105" endRot="0 0 -7.687719" />
+      <part node="Tube1" startTime="5.94375" endTime="6.3" startTrans="0 0.07618719 0" endTrans="0 0.08382689 0" />
+      <part node="Tube2" startTime="5.94375" endTime="6.3" startTrans="0 0.07618719 0" endTrans="0 0.08382689 0" />
+      <part node="Tube3" startTime="5.94375" endTime="6.3" startTrans="0 0.07618719 0" endTrans="0 0.08382689 0" />
+      <part node="Tube4" startTime="5.94375" endTime="6.3" startTrans="0 0.07618719 0" endTrans="0 0.08382689 0" />
+      <part node="Tube5" startTime="5.94375" endTime="6.3" startTrans="0 0.07618719 0" endTrans="0 0.08382689 0" />
+      <part node="tipLeft" startTime="6.3" endTime="6.65625" startRot="0 0 -21" endRot="0 0 -22.96619" />
+      <part node="Ram" startTime="6.3" endTime="6.65625" startRot="0 0 -7.687719" endRot="0 0 -8.532278" />
+      <part node="Tube1" startTime="6.3" endTime="6.65625" startTrans="0 0.08382689 0" endTrans="0 0.09141353 0" />
+      <part node="Tube2" startTime="6.3" endTime="6.65625" startTrans="0 0.08382689 0" endTrans="0 0.09141353 0" />
+      <part node="Tube3" startTime="6.3" endTime="6.65625" startTrans="0 0.08382689 0" endTrans="0 0.09141353 0" />
+      <part node="Tube4" startTime="6.3" endTime="6.65625" startTrans="0 0.08382689 0" endTrans="0 0.09141353 0" />
+      <part node="Tube5" startTime="6.3" endTime="6.65625" startTrans="0 0.08382689 0" endTrans="0 0.09141353 0" />
+      <part node="tipLeft" startTime="6.65625" endTime="7.0125" startRot="0 0 -22.96619" endRot="0 0 -24.91699" />
+      <part node="Ram" startTime="6.65625" endTime="7.0125" startRot="0 0 -8.532278" endRot="0 0 -9.380617" />
+      <part node="Tube1" startTime="6.65625" endTime="7.0125" startTrans="0 0.09141353 0" endTrans="0 0.09888605 0" />
+      <part node="Tube2" startTime="6.65625" endTime="7.0125" startTrans="0 0.09141353 0" endTrans="0 0.09888605 0" />
+      <part node="Tube3" startTime="6.65625" endTime="7.0125" startTrans="0 0.09141353 0" endTrans="0 0.09888605 0" />
+      <part node="Tube4" startTime="6.65625" endTime="7.0125" startTrans="0 0.09141353 0" endTrans="0 0.09888605 0" />
+      <part node="Tube5" startTime="6.65625" endTime="7.0125" startTrans="0 0.09141353 0" endTrans="0 0.09888605 0" />
+      <part node="tipLeft" startTime="7.0125" endTime="7.36875" startRot="0 0 -24.91699" endRot="0 0 -26.83704" />
+      <part node="Ram" startTime="7.0125" endTime="7.36875" startRot="0 0 -9.380617" endRot="0 0 -10.22452" />
+      <part node="Tube1" startTime="7.0125" endTime="7.36875" startTrans="0 0.09888605 0" endTrans="0 0.1061852 0" />
+      <part node="Tube2" startTime="7.0125" endTime="7.36875" startTrans="0 0.09888605 0" endTrans="0 0.1061852 0" />
+      <part node="Tube3" startTime="7.0125" endTime="7.36875" startTrans="0 0.09888605 0" endTrans="0 0.1061852 0" />
+      <part node="Tube4" startTime="7.0125" endTime="7.36875" startTrans="0 0.09888605 0" endTrans="0 0.1061852 0" />
+      <part node="Tube5" startTime="7.0125" endTime="7.36875" startTrans="0 0.09888605 0" endTrans="0 0.1061852 0" />
+      <part node="tipLeft" startTime="7.36875" endTime="7.725" startRot="0 0 -26.83704" endRot="0 0 -28.71094" />
+      <part node="Ram" startTime="7.36875" endTime="7.725" startRot="0 0 -10.22452" endRot="0 0 -11.05576" />
+      <part node="Tube1" startTime="7.36875" endTime="7.725" startTrans="0 0.1061852 0" endTrans="0 0.1132539 0" />
+      <part node="Tube2" startTime="7.36875" endTime="7.725" startTrans="0 0.1061852 0" endTrans="0 0.1132539 0" />
+      <part node="Tube3" startTime="7.36875" endTime="7.725" startTrans="0 0.1061852 0" endTrans="0 0.1132539 0" />
+      <part node="Tube4" startTime="7.36875" endTime="7.725" startTrans="0 0.1061852 0" endTrans="0 0.1132539 0" />
+      <part node="Tube5" startTime="7.36875" endTime="7.725" startTrans="0 0.1061852 0" endTrans="0 0.1132539 0" />
+      <part node="tipLeft" startTime="7.725" endTime="8.08125" startRot="0 0 -28.71094" endRot="0 0 -30.52332" />
+      <part node="Ram" startTime="7.725" endTime="8.08125" startRot="0 0 -11.05576" endRot="0 0 -11.86614" />
+      <part node="Tube1" startTime="7.725" endTime="8.08125" startTrans="0 0.1132539 0" endTrans="0 0.1200367 0" />
+      <part node="Tube2" startTime="7.725" endTime="8.08125" startTrans="0 0.1132539 0" endTrans="0 0.1200367 0" />
+      <part node="Tube3" startTime="7.725" endTime="8.08125" startTrans="0 0.1132539 0" endTrans="0 0.1200367 0" />
+      <part node="Tube4" startTime="7.725" endTime="8.08125" startTrans="0 0.1132539 0" endTrans="0 0.1200367 0" />
+      <part node="Tube5" startTime="7.725" endTime="8.08125" startTrans="0 0.1132539 0" endTrans="0 0.1200367 0" />
+      <part node="tipLeft" startTime="8.08125" endTime="8.4375" startRot="0 0 -30.52332" endRot="0 0 -32.25879" />
+      <part node="Ram" startTime="8.08125" endTime="8.4375" startRot="0 0 -11.86614" endRot="0 0 -12.64748" />
+      <part node="Tube1" startTime="8.08125" endTime="8.4375" startTrans="0 0.1200367 0" endTrans="0 0.1264807 0" />
+      <part node="Tube2" startTime="8.08125" endTime="8.4375" startTrans="0 0.1200367 0" endTrans="0 0.1264807 0" />
+      <part node="Tube3" startTime="8.08125" endTime="8.4375" startTrans="0 0.1200367 0" endTrans="0 0.1264807 0" />
+      <part node="Tube4" startTime="8.08125" endTime="8.4375" startTrans="0 0.1200367 0" endTrans="0 0.1264807 0" />
+      <part node="Tube5" startTime="8.08125" endTime="8.4375" startTrans="0 0.1200367 0" endTrans="0 0.1264807 0" />
+      <part node="tipLeft" startTime="8.4375" endTime="8.79375" startRot="0 0 -32.25879" endRot="0 0 -33.90198" />
+      <part node="Ram" startTime="8.4375" endTime="8.79375" startRot="0 0 -12.64748" endRot="0 0 -13.39166" />
+      <part node="Tube1" startTime="8.4375" endTime="8.79375" startTrans="0 0.1264807 0" endTrans="0 0.1325345 0" />
+      <part node="Tube2" startTime="8.4375" endTime="8.79375" startTrans="0 0.1264807 0" endTrans="0 0.1325345 0" />
+      <part node="Tube3" startTime="8.4375" endTime="8.79375" startTrans="0 0.1264807 0" endTrans="0 0.1325345 0" />
+      <part node="Tube4" startTime="8.4375" endTime="8.79375" startTrans="0 0.1264807 0" endTrans="0 0.1325345 0" />
+      <part node="Tube5" startTime="8.4375" endTime="8.79375" startTrans="0 0.1264807 0" endTrans="0 0.1325345 0" />
+      <part node="tipLeft" startTime="8.79375" endTime="9.15" startRot="0 0 -33.90198" endRot="0 0 -35.4375" />
+      <part node="Ram" startTime="8.79375" endTime="9.15" startRot="0 0 -13.39166" endRot="0 0 -14.09062" />
+      <part node="Tube1" startTime="8.79375" endTime="9.15" startTrans="0 0.1325345 0" endTrans="0 0.1381487 0" />
+      <part node="Tube2" startTime="8.79375" endTime="9.15" startTrans="0 0.1325345 0" endTrans="0 0.1381487 0" />
+      <part node="Tube3" startTime="8.79375" endTime="9.15" startTrans="0 0.1325345 0" endTrans="0 0.1381487 0" />
+      <part node="Tube4" startTime="8.79375" endTime="9.15" startTrans="0 0.1325345 0" endTrans="0 0.1381487 0" />
+      <part node="Tube5" startTime="8.79375" endTime="9.15" startTrans="0 0.1325345 0" endTrans="0 0.1381487 0" />
+      <part node="tipLeft" startTime="9.15" endTime="9.50625" startRot="0 0 -35.4375" endRot="0 0 -36.84998" />
+      <part node="Ram" startTime="9.15" endTime="9.50625" startRot="0 0 -14.09062" endRot="0 0 -14.73635" />
+      <part node="Tube1" startTime="9.15" endTime="9.50625" startTrans="0 0.1381487 0" endTrans="0 0.1432755 0" />
+      <part node="Tube2" startTime="9.15" endTime="9.50625" startTrans="0 0.1381487 0" endTrans="0 0.1432755 0" />
+      <part node="Tube3" startTime="9.15" endTime="9.50625" startTrans="0 0.1381487 0" endTrans="0 0.1432755 0" />
+      <part node="Tube4" startTime="9.15" endTime="9.50625" startTrans="0 0.1381487 0" endTrans="0 0.1432755 0" />
+      <part node="Tube5" startTime="9.15" endTime="9.50625" startTrans="0 0.1381487 0" endTrans="0 0.1432755 0" />
+      <part node="tipLeft" startTime="9.50625" endTime="9.8625" startRot="0 0 -36.84998" endRot="0 0 -38.12402" />
+      <part node="Ram" startTime="9.50625" endTime="9.8625" startRot="0 0 -14.73635" endRot="0 0 -15.32094" />
+      <part node="Tube1" startTime="9.50625" endTime="9.8625" startTrans="0 0.1432755 0" endTrans="0 0.1478684 0" />
+      <part node="Tube2" startTime="9.50625" endTime="9.8625" startTrans="0 0.1432755 0" endTrans="0 0.1478684 0" />
+      <part node="Tube3" startTime="9.50625" endTime="9.8625" startTrans="0 0.1432755 0" endTrans="0 0.1478684 0" />
+      <part node="Tube4" startTime="9.50625" endTime="9.8625" startTrans="0 0.1432755 0" endTrans="0 0.1478684 0" />
+      <part node="Tube5" startTime="9.50625" endTime="9.8625" startTrans="0 0.1432755 0" endTrans="0 0.1478684 0" />
+      <part node="tipLeft" startTime="9.8625" endTime="10.2188" startRot="0 0 -38.12402" endRot="0 0 -39.24426" />
+      <part node="Ram" startTime="9.8625" endTime="10.2188" startRot="0 0 -15.32094" endRot="0 0 -15.83653" />
+      <part node="Tube1" startTime="9.8625" endTime="10.2188" startTrans="0 0.1478684 0" endTrans="0 0.1518816 0" />
+      <part node="Tube2" startTime="9.8625" endTime="10.2188" startTrans="0 0.1478684 0" endTrans="0 0.1518816 0" />
+      <part node="Tube3" startTime="9.8625" endTime="10.2188" startTrans="0 0.1478684 0" endTrans="0 0.1518816 0" />
+      <part node="Tube4" startTime="9.8625" endTime="10.2188" startTrans="0 0.1478684 0" endTrans="0 0.1518816 0" />
+      <part node="Tube5" startTime="9.8625" endTime="10.2188" startTrans="0 0.1478684 0" endTrans="0 0.1518816 0" />
+      <part node="tipLeft" startTime="10.2188" endTime="10.575" startRot="0 0 -39.24426" endRot="0 0 -40.19531" />
+      <part node="Ram" startTime="10.2188" endTime="10.575" startRot="0 0 -15.83653" endRot="0 0 -16.27534" />
+      <part node="Tube1" startTime="10.2188" endTime="10.575" startTrans="0 0.1518816 0" endTrans="0 0.15527 0" />
+      <part node="Tube2" startTime="10.2188" endTime="10.575" startTrans="0 0.1518816 0" endTrans="0 0.15527 0" />
+      <part node="Tube3" startTime="10.2188" endTime="10.575" startTrans="0 0.1518816 0" endTrans="0 0.15527 0" />
+      <part node="Tube4" startTime="10.2188" endTime="10.575" startTrans="0 0.1518816 0" endTrans="0 0.15527 0" />
+      <part node="Tube5" startTime="10.2188" endTime="10.575" startTrans="0 0.1518816 0" endTrans="0 0.15527 0" />
+      <part node="tipLeft" startTime="10.575" endTime="10.9313" startRot="0 0 -40.19531" endRot="0 0 -40.96179" />
+      <part node="Ram" startTime="10.575" endTime="10.9313" startRot="0 0 -16.27534" endRot="0 0 -16.62969" />
+      <part node="Tube1" startTime="10.575" endTime="10.9313" startTrans="0 0.15527 0" endTrans="0 0.157988 0" />
+      <part node="Tube2" startTime="10.575" endTime="10.9313" startTrans="0 0.15527 0" endTrans="0 0.157988 0" />
+      <part node="Tube3" startTime="10.575" endTime="10.9313" startTrans="0 0.15527 0" endTrans="0 0.157988 0" />
+      <part node="Tube4" startTime="10.575" endTime="10.9313" startTrans="0 0.15527 0" endTrans="0 0.157988 0" />
+      <part node="Tube5" startTime="10.575" endTime="10.9313" startTrans="0 0.15527 0" endTrans="0 0.157988 0" />
+      <part node="tipLeft" startTime="10.9313" endTime="11.2875" startRot="0 0 -40.96179" endRot="0 0 -41.52832" />
+      <part node="Ram" startTime="10.9313" endTime="11.2875" startRot="0 0 -16.62969" endRot="0 0 -16.89199" />
+      <part node="Tube1" startTime="10.9313" endTime="11.2875" startTrans="0 0.157988 0" endTrans="0 0.1599896 0" />
+      <part node="Tube2" startTime="10.9313" endTime="11.2875" startTrans="0 0.157988 0" endTrans="0 0.1599896 0" />
+      <part node="Tube3" startTime="10.9313" endTime="11.2875" startTrans="0 0.157988 0" endTrans="0 0.1599896 0" />
+      <part node="Tube4" startTime="10.9313" endTime="11.2875" startTrans="0 0.157988 0" endTrans="0 0.1599896 0" />
+      <part node="Tube5" startTime="10.9313" endTime="11.2875" startTrans="0 0.157988 0" endTrans="0 0.1599896 0" />
+      <part node="tipLeft" startTime="11.2875" endTime="11.6438" startRot="0 0 -41.52832" endRot="0 0 -41.87952" />
+      <part node="Ram" startTime="11.2875" endTime="11.6438" startRot="0 0 -16.89199" endRot="0 0 -17.05475" />
+      <part node="Tube1" startTime="11.2875" endTime="11.6438" startTrans="0 0.1599896 0" endTrans="0 0.1612272 0" />
+      <part node="Tube2" startTime="11.2875" endTime="11.6438" startTrans="0 0.1599896 0" endTrans="0 0.1612272 0" />
+      <part node="Tube3" startTime="11.2875" endTime="11.6438" startTrans="0 0.1599896 0" endTrans="0 0.1612272 0" />
+      <part node="Tube4" startTime="11.2875" endTime="11.6438" startTrans="0 0.1599896 0" endTrans="0 0.1612272 0" />
+      <part node="Tube5" startTime="11.2875" endTime="11.6438" startTrans="0 0.1599896 0" endTrans="0 0.1612272 0" />
+      <part node="tipLeft" startTime="11.6438" endTime="12" startRot="0 0 -41.87952" endRot="0 0 -42" />
+      <part node="Ram" startTime="11.6438" endTime="12" startRot="0 0 -17.05475" endRot="0 0 -17.11062" />
+      <part node="Tube1" startTime="11.6438" endTime="12" startTrans="0 0.1612272 0" endTrans="0 0.1616512 0" />
+      <part node="Tube2" startTime="11.6438" endTime="12" startTrans="0 0.1612272 0" endTrans="0 0.1616512 0" />
+      <part node="Tube3" startTime="11.6438" endTime="12" startTrans="0 0.1612272 0" endTrans="0 0.1616512 0" />
+      <part node="Tube4" startTime="11.6438" endTime="12" startTrans="0 0.1612272 0" endTrans="0 0.1616512 0" />
+      <part node="Tube5" startTime="11.6438" endTime="12" startTrans="0 0.1612272 0" endTrans="0 0.1616512 0" />
+      <part node="dischargeLeft" startTime="0" endTime="4.2" startTipSideEmptyFactor="0.02" endTipSideEmptyFactor="0.02" />
+      <part node="effectsLeft" startTime="0" endTime="4.2" startScale="0.12 1 1" endScale="0.12 1 1" />
+      <part node="dischargeLeft" startTime="4.2" endTime="4.45" startTipSideEmptyFactor="0.02" endTipSideEmptyFactor="0.03928241" />
+      <part node="effectsLeft" startTime="4.2" endTime="4.45" startScale="0.12 1 1" endScale="0.1373148 1 1" />
+      <part node="dischargeLeft" startTime="4.45" endTime="4.7" startTipSideEmptyFactor="0.03928241" endTipSideEmptyFactor="0.09259259" />
+      <part node="effectsLeft" startTime="4.45" endTime="4.7" startScale="0.1373148 1 1" endScale="0.1851852 1 1" />
+      <part node="dischargeLeft" startTime="4.7" endTime="4.95" startTipSideEmptyFactor="0.09259259" endTipSideEmptyFactor="0.173125" />
+      <part node="effectsLeft" startTime="4.7" endTime="4.95" startScale="0.1851852 1 1" endScale="0.2575 1 1" />
+      <part node="dischargeLeft" startTime="4.95" endTime="5.2" startTipSideEmptyFactor="0.173125" endTipSideEmptyFactor="0.2740741" />
+      <part node="effectsLeft" startTime="4.95" endTime="5.2" startScale="0.2575 1 1" endScale="0.3481481 1 1" />
+      <part node="dischargeLeft" startTime="5.2" endTime="5.45" startTipSideEmptyFactor="0.2740741" endTipSideEmptyFactor="0.3886343" />
+      <part node="effectsLeft" startTime="5.2" endTime="5.45" startScale="0.3481481 1 1" endScale="0.4510185 1 1" />
+      <part node="dischargeLeft" startTime="5.45" endTime="5.7" startTipSideEmptyFactor="0.3886343" endTipSideEmptyFactor="0.51" />
+      <part node="effectsLeft" startTime="5.45" endTime="5.7" startScale="0.4510185 1 1" endScale="0.56 1 1" />
+      <part node="dischargeLeft" startTime="5.7" endTime="5.95" startTipSideEmptyFactor="0.51" endTipSideEmptyFactor="0.6313657" />
+      <part node="effectsLeft" startTime="5.7" endTime="5.95" startScale="0.56 1 1" endScale="0.6689815 1 1" />
+      <part node="dischargeLeft" startTime="5.95" endTime="6.2" startTipSideEmptyFactor="0.6313657" endTipSideEmptyFactor="0.7459259" />
+      <part node="effectsLeft" startTime="5.95" endTime="6.2" startScale="0.6689815 1 1" endScale="0.7718519 1 1" />
+      <part node="dischargeLeft" startTime="6.2" endTime="6.45" startTipSideEmptyFactor="0.7459259" endTipSideEmptyFactor="0.846875" />
+      <part node="effectsLeft" startTime="6.2" endTime="6.45" startScale="0.7718519 1 1" endScale="0.8625 1 1" />
+      <part node="dischargeLeft" startTime="6.45" endTime="6.7" startTipSideEmptyFactor="0.846875" endTipSideEmptyFactor="0.9274074" />
+      <part node="effectsLeft" startTime="6.45" endTime="6.7" startScale="0.8625 1 1" endScale="0.9348148 1 1" />
+      <part node="dischargeLeft" startTime="6.7" endTime="6.95" startTipSideEmptyFactor="0.9274074" endTipSideEmptyFactor="0.9807176" />
+      <part node="effectsLeft" startTime="6.7" endTime="6.95" startScale="0.9348148 1 1" endScale="0.9826852 1 1" />
+      <part node="dischargeLeft" startTime="6.95" endTime="7.2" startTipSideEmptyFactor="0.9807176" endTipSideEmptyFactor="1" />
+      <part node="effectsLeft" startTime="6.95" endTime="7.2" startScale="0.9826852 1 1" endScale="1 1 1" />
+      <sound template="hydraulicOpen05" direction="1" startTime="0.01" endTime="11.99" fadeIn="0.1" fadeOut="0.1" />
+      <sound template="hydraulicClose02" direction="-1" startTime="0.01" endTime="11.99" fadeIn="0.1" fadeOut="0.1" />
+      <sound template="clackVar2" direction="1" startTime="0.05" />
+      <sound template="cylinderPunch" direction="1" startTime="11.98" />
+      <sound template="trailerCloseImpact_01" direction="-1" startTime="0.12" pitchScale="0.85" />
+      <sound template="latchSmall" direction="-1" startTime="0.02" />
+    </animation>
+    <animation name="tipAnimationRight">
+      <part node="lockRight" startTime="0" endTime="0.6" startRot="0 0 0" endRot="0 0 108" />
+      <part node="Right" startTime="0.6" endTime="6" startRot="0 0 0" endRot="0 0 -57" />
+      <part node="tipRight" startTime="0.6" endTime="0.95625" startRot="0 0 0" endRot="0 0 0.1204834" />
+      <part node="Ram" startTime="0.6" endTime="0.95625" startRot="0 0 -0" endRot="0 0 0.030626" />
+      <part node="Tube1" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0004920206 0" />
+      <part node="Tube2" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0004920206 0" />
+      <part node="Tube3" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0004920206 0" />
+      <part node="Tube4" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0004920206 0" />
+      <part node="Tube5" startTime="0.6" endTime="0.95625" startTrans="0 0 0" endTrans="0 0.0004920206 0" />
+      <part node="tipRight" startTime="0.95625" endTime="1.3125" startRot="0 0 0.1204834" endRot="0 0 0.4716797" />
+      <part node="Ram" startTime="0.95625" endTime="1.3125" startRot="0 0 0.030626" endRot="0 0 0.1215222" />
+      <part node="Tube1" startTime="0.95625" endTime="1.3125" startTrans="0 0.0004920206 0" endTrans="0 0.001925721 0" />
+      <part node="Tube2" startTime="0.95625" endTime="1.3125" startTrans="0 0.0004920206 0" endTrans="0 0.001925721 0" />
+      <part node="Tube3" startTime="0.95625" endTime="1.3125" startTrans="0 0.0004920206 0" endTrans="0 0.001925721 0" />
+      <part node="Tube4" startTime="0.95625" endTime="1.3125" startTrans="0 0.0004920206 0" endTrans="0 0.001925721 0" />
+      <part node="Tube5" startTime="0.95625" endTime="1.3125" startTrans="0 0.0004920206 0" endTrans="0 0.001925721 0" />
+      <part node="tipRight" startTime="1.3125" endTime="1.66875" startRot="0 0 0.4716797" endRot="0 0 1.038208" />
+      <part node="Ram" startTime="1.3125" endTime="1.66875" startRot="0 0 0.1215222" endRot="0 0 0.2730409" />
+      <part node="Tube1" startTime="1.3125" endTime="1.66875" startTrans="0 0.001925721 0" endTrans="0 0.004236901 0" />
+      <part node="Tube2" startTime="1.3125" endTime="1.66875" startTrans="0 0.001925721 0" endTrans="0 0.004236901 0" />
+      <part node="Tube3" startTime="1.3125" endTime="1.66875" startTrans="0 0.001925721 0" endTrans="0 0.004236901 0" />
+      <part node="Tube4" startTime="1.3125" endTime="1.66875" startTrans="0 0.001925721 0" endTrans="0 0.004236901 0" />
+      <part node="Tube5" startTime="1.3125" endTime="1.66875" startTrans="0 0.001925721 0" endTrans="0 0.004236901 0" />
+      <part node="tipRight" startTime="1.66875" endTime="2.025" startRot="0 0 1.038208" endRot="0 0 1.804688" />
+      <part node="Ram" startTime="1.66875" endTime="2.025" startRot="0 0 0.2730409" endRot="0 0 0.4870267" />
+      <part node="Tube1" startTime="1.66875" endTime="2.025" startTrans="0 0.004236901 0" endTrans="0 0.007360547 0" />
+      <part node="Tube2" startTime="1.66875" endTime="2.025" startTrans="0 0.004236901 0" endTrans="0 0.007360547 0" />
+      <part node="Tube3" startTime="1.66875" endTime="2.025" startTrans="0 0.004236901 0" endTrans="0 0.007360547 0" />
+      <part node="Tube4" startTime="1.66875" endTime="2.025" startTrans="0 0.004236901 0" endTrans="0 0.007360547 0" />
+      <part node="Tube5" startTime="1.66875" endTime="2.025" startTrans="0 0.004236901 0" endTrans="0 0.007360547 0" />
+      <part node="tipRight" startTime="2.025" endTime="2.38125" startRot="0 0 1.804688" endRot="0 0 2.755737" />
+      <part node="Ram" startTime="2.025" endTime="2.38125" startRot="0 0 0.4870267" endRot="0 0 0.7656994" />
+      <part node="Tube1" startTime="2.025" endTime="2.38125" startTrans="0 0.007360547 0" endTrans="0 0.01123088 0" />
+      <part node="Tube2" startTime="2.025" endTime="2.38125" startTrans="0 0.007360547 0" endTrans="0 0.01123088 0" />
+      <part node="Tube3" startTime="2.025" endTime="2.38125" startTrans="0 0.007360547 0" endTrans="0 0.01123088 0" />
+      <part node="Tube4" startTime="2.025" endTime="2.38125" startTrans="0 0.007360547 0" endTrans="0 0.01123088 0" />
+      <part node="Tube5" startTime="2.025" endTime="2.38125" startTrans="0 0.007360547 0" endTrans="0 0.01123088 0" />
+      <part node="tipRight" startTime="2.38125" endTime="2.7375" startRot="0 0 2.755737" endRot="0 0 3.875977" />
+      <part node="Ram" startTime="2.38125" endTime="2.7375" startRot="0 0 0.7656994" endRot="0 0 1.110754" />
+      <part node="Tube1" startTime="2.38125" endTime="2.7375" startTrans="0 0.01123088 0" endTrans="0 0.01578142 0" />
+      <part node="Tube2" startTime="2.38125" endTime="2.7375" startTrans="0 0.01123088 0" endTrans="0 0.01578142 0" />
+      <part node="Tube3" startTime="2.38125" endTime="2.7375" startTrans="0 0.01123088 0" endTrans="0 0.01578142 0" />
+      <part node="Tube4" startTime="2.38125" endTime="2.7375" startTrans="0 0.01123088 0" endTrans="0 0.01578142 0" />
+      <part node="Tube5" startTime="2.38125" endTime="2.7375" startTrans="0 0.01123088 0" endTrans="0 0.01578142 0" />
+      <part node="tipRight" startTime="2.7375" endTime="3.09375" startRot="0 0 3.875977" endRot="0 0 5.150024" />
+      <part node="Ram" startTime="2.7375" endTime="3.09375" startRot="0 0 1.110754" endRot="0 0 1.522767" />
+      <part node="Tube1" startTime="2.7375" endTime="3.09375" startTrans="0 0.01578142 0" endTrans="0 0.02094507 0" />
+      <part node="Tube2" startTime="2.7375" endTime="3.09375" startTrans="0 0.01578142 0" endTrans="0 0.02094507 0" />
+      <part node="Tube3" startTime="2.7375" endTime="3.09375" startTrans="0 0.01578142 0" endTrans="0 0.02094507 0" />
+      <part node="Tube4" startTime="2.7375" endTime="3.09375" startTrans="0 0.01578142 0" endTrans="0 0.02094507 0" />
+      <part node="Tube5" startTime="2.7375" endTime="3.09375" startTrans="0 0.01578142 0" endTrans="0 0.02094507 0" />
+      <part node="tipRight" startTime="3.09375" endTime="3.45" startRot="0 0 5.150024" endRot="0 0 6.5625" />
+      <part node="Ram" startTime="3.09375" endTime="3.45" startRot="0 0 1.522767" endRot="0 0 2.000894" />
+      <part node="Tube1" startTime="3.09375" endTime="3.45" startTrans="0 0.02094507 0" endTrans="0 0.02665419 0" />
+      <part node="Tube2" startTime="3.09375" endTime="3.45" startTrans="0 0.02094507 0" endTrans="0 0.02665419 0" />
+      <part node="Tube3" startTime="3.09375" endTime="3.45" startTrans="0 0.02094507 0" endTrans="0 0.02665419 0" />
+      <part node="Tube4" startTime="3.09375" endTime="3.45" startTrans="0 0.02094507 0" endTrans="0 0.02665419 0" />
+      <part node="Tube5" startTime="3.09375" endTime="3.45" startTrans="0 0.02094507 0" endTrans="0 0.02665419 0" />
+      <part node="tipRight" startTime="3.45" endTime="3.80625" startRot="0 0 6.5625" endRot="0 0 8.098022" />
+      <part node="Ram" startTime="3.45" endTime="3.80625" startRot="0 0 2.000894" endRot="0 0 2.542814" />
+      <part node="Tube1" startTime="3.45" endTime="3.80625" startTrans="0 0.02665419 0" endTrans="0 0.03284081 0" />
+      <part node="Tube2" startTime="3.45" endTime="3.80625" startTrans="0 0.02665419 0" endTrans="0 0.03284081 0" />
+      <part node="Tube3" startTime="3.45" endTime="3.80625" startTrans="0 0.02665419 0" endTrans="0 0.03284081 0" />
+      <part node="Tube4" startTime="3.45" endTime="3.80625" startTrans="0 0.02665419 0" endTrans="0 0.03284081 0" />
+      <part node="Tube5" startTime="3.45" endTime="3.80625" startTrans="0 0.02665419 0" endTrans="0 0.03284081 0" />
+      <part node="tipRight" startTime="3.80625" endTime="4.1625" startRot="0 0 8.098022" endRot="0 0 9.741211" />
+      <part node="Ram" startTime="3.80625" endTime="4.1625" startRot="0 0 2.542814" endRot="0 0 3.144824" />
+      <part node="Tube1" startTime="3.80625" endTime="4.1625" startTrans="0 0.03284081 0" endTrans="0 0.03943678 0" />
+      <part node="Tube2" startTime="3.80625" endTime="4.1625" startTrans="0 0.03284081 0" endTrans="0 0.03943678 0" />
+      <part node="Tube3" startTime="3.80625" endTime="4.1625" startTrans="0 0.03284081 0" endTrans="0 0.03943678 0" />
+      <part node="Tube4" startTime="3.80625" endTime="4.1625" startTrans="0 0.03284081 0" endTrans="0 0.03943678 0" />
+      <part node="Tube5" startTime="3.80625" endTime="4.1625" startTrans="0 0.03284081 0" endTrans="0 0.03943678 0" />
+      <part node="tipRight" startTime="4.1625" endTime="4.51875" startRot="0 0 9.741211" endRot="0 0 11.47668" />
+      <part node="Ram" startTime="4.1625" endTime="4.51875" startRot="0 0 3.144824" endRot="0 0 3.80203" />
+      <part node="Tube1" startTime="4.1625" endTime="4.51875" startTrans="0 0.03943678 0" endTrans="0 0.04637396 0" />
+      <part node="Tube2" startTime="4.1625" endTime="4.51875" startTrans="0 0.03943678 0" endTrans="0 0.04637396 0" />
+      <part node="Tube3" startTime="4.1625" endTime="4.51875" startTrans="0 0.03943678 0" endTrans="0 0.04637396 0" />
+      <part node="Tube4" startTime="4.1625" endTime="4.51875" startTrans="0 0.03943678 0" endTrans="0 0.04637396 0" />
+      <part node="Tube5" startTime="4.1625" endTime="4.51875" startTrans="0 0.03943678 0" endTrans="0 0.04637396 0" />
+      <part node="tipRight" startTime="4.51875" endTime="4.875" startRot="0 0 11.47668" endRot="0 0 13.28906" />
+      <part node="Ram" startTime="4.51875" endTime="4.875" startRot="0 0 3.80203" endRot="0 0 4.508559" />
+      <part node="Tube1" startTime="4.51875" endTime="4.875" startTrans="0 0.04637396 0" endTrans="0 0.05358451 0" />
+      <part node="Tube2" startTime="4.51875" endTime="4.875" startTrans="0 0.04637396 0" endTrans="0 0.05358451 0" />
+      <part node="Tube3" startTime="4.51875" endTime="4.875" startTrans="0 0.04637396 0" endTrans="0 0.05358451 0" />
+      <part node="Tube4" startTime="4.51875" endTime="4.875" startTrans="0 0.04637396 0" endTrans="0 0.05358451 0" />
+      <part node="Tube5" startTime="4.51875" endTime="4.875" startTrans="0 0.04637396 0" endTrans="0 0.05358451 0" />
+      <part node="tipRight" startTime="4.875" endTime="5.23125" startRot="0 0 13.28906" endRot="0 0 15.16296" />
+      <part node="Ram" startTime="4.875" endTime="5.23125" startRot="0 0 4.508559" endRot="0 0 5.257781" />
+      <part node="Tube1" startTime="4.875" endTime="5.23125" startTrans="0 0.05358451 0" endTrans="0 0.0610011 0" />
+      <part node="Tube2" startTime="4.875" endTime="5.23125" startTrans="0 0.05358451 0" endTrans="0 0.0610011 0" />
+      <part node="Tube3" startTime="4.875" endTime="5.23125" startTrans="0 0.05358451 0" endTrans="0 0.0610011 0" />
+      <part node="Tube4" startTime="4.875" endTime="5.23125" startTrans="0 0.05358451 0" endTrans="0 0.0610011 0" />
+      <part node="Tube5" startTime="4.875" endTime="5.23125" startTrans="0 0.05358451 0" endTrans="0 0.0610011 0" />
+      <part node="tipRight" startTime="5.23125" endTime="5.5875" startRot="0 0 15.16296" endRot="0 0 17.08301" />
+      <part node="Ram" startTime="5.23125" endTime="5.5875" startRot="0 0 5.257781" endRot="0 0 6.042498" />
+      <part node="Tube1" startTime="5.23125" endTime="5.5875" startTrans="0 0.0610011 0" endTrans="0 0.06855717 0" />
+      <part node="Tube2" startTime="5.23125" endTime="5.5875" startTrans="0 0.0610011 0" endTrans="0 0.06855717 0" />
+      <part node="Tube3" startTime="5.23125" endTime="5.5875" startTrans="0 0.0610011 0" endTrans="0 0.06855717 0" />
+      <part node="Tube4" startTime="5.23125" endTime="5.5875" startTrans="0 0.0610011 0" endTrans="0 0.06855717 0" />
+      <part node="Tube5" startTime="5.23125" endTime="5.5875" startTrans="0 0.0610011 0" endTrans="0 0.06855717 0" />
+      <part node="tipRight" startTime="5.5875" endTime="5.94375" startRot="0 0 17.08301" endRot="0 0 19.03381" />
+      <part node="Ram" startTime="5.5875" endTime="5.94375" startRot="0 0 6.042498" endRot="0 0 6.855105" />
+      <part node="Tube1" startTime="5.5875" endTime="5.94375" startTrans="0 0.06855717 0" endTrans="0 0.07618719 0" />
+      <part node="Tube2" startTime="5.5875" endTime="5.94375" startTrans="0 0.06855717 0" endTrans="0 0.07618719 0" />
+      <part node="Tube3" startTime="5.5875" endTime="5.94375" startTrans="0 0.06855717 0" endTrans="0 0.07618719 0" />
+      <part node="Tube4" startTime="5.5875" endTime="5.94375" startTrans="0 0.06855717 0" endTrans="0 0.07618719 0" />
+      <part node="Tube5" startTime="5.5875" endTime="5.94375" startTrans="0 0.06855717 0" endTrans="0 0.07618719 0" />
+      <part node="tipRight" startTime="5.94375" endTime="6.3" startRot="0 0 19.03381" endRot="0 0 21" />
+      <part node="Ram" startTime="5.94375" endTime="6.3" startRot="0 0 6.855105" endRot="0 0 7.687719" />
+      <part node="Tube1" startTime="5.94375" endTime="6.3" startTrans="0 0.07618719 0" endTrans="0 0.08382689 0" />
+      <part node="Tube2" startTime="5.94375" endTime="6.3" startTrans="0 0.07618719 0" endTrans="0 0.08382689 0" />
+      <part node="Tube3" startTime="5.94375" endTime="6.3" startTrans="0 0.07618719 0" endTrans="0 0.08382689 0" />
+      <part node="Tube4" startTime="5.94375" endTime="6.3" startTrans="0 0.07618719 0" endTrans="0 0.08382689 0" />
+      <part node="Tube5" startTime="5.94375" endTime="6.3" startTrans="0 0.07618719 0" endTrans="0 0.08382689 0" />
+      <part node="tipRight" startTime="6.3" endTime="6.65625" startRot="0 0 21" endRot="0 0 22.96619" />
+      <part node="Ram" startTime="6.3" endTime="6.65625" startRot="0 0 7.687719" endRot="0 0 8.532278" />
+      <part node="Tube1" startTime="6.3" endTime="6.65625" startTrans="0 0.08382689 0" endTrans="0 0.09141353 0" />
+      <part node="Tube2" startTime="6.3" endTime="6.65625" startTrans="0 0.08382689 0" endTrans="0 0.09141353 0" />
+      <part node="Tube3" startTime="6.3" endTime="6.65625" startTrans="0 0.08382689 0" endTrans="0 0.09141353 0" />
+      <part node="Tube4" startTime="6.3" endTime="6.65625" startTrans="0 0.08382689 0" endTrans="0 0.09141353 0" />
+      <part node="Tube5" startTime="6.3" endTime="6.65625" startTrans="0 0.08382689 0" endTrans="0 0.09141353 0" />
+      <part node="tipRight" startTime="6.65625" endTime="7.0125" startRot="0 0 22.96619" endRot="0 0 24.91699" />
+      <part node="Ram" startTime="6.65625" endTime="7.0125" startRot="0 0 8.532278" endRot="0 0 9.380617" />
+      <part node="Tube1" startTime="6.65625" endTime="7.0125" startTrans="0 0.09141353 0" endTrans="0 0.09888605 0" />
+      <part node="Tube2" startTime="6.65625" endTime="7.0125" startTrans="0 0.09141353 0" endTrans="0 0.09888605 0" />
+      <part node="Tube3" startTime="6.65625" endTime="7.0125" startTrans="0 0.09141353 0" endTrans="0 0.09888605 0" />
+      <part node="Tube4" startTime="6.65625" endTime="7.0125" startTrans="0 0.09141353 0" endTrans="0 0.09888605 0" />
+      <part node="Tube5" startTime="6.65625" endTime="7.0125" startTrans="0 0.09141353 0" endTrans="0 0.09888605 0" />
+      <part node="tipRight" startTime="7.0125" endTime="7.36875" startRot="0 0 24.91699" endRot="0 0 26.83704" />
+      <part node="Ram" startTime="7.0125" endTime="7.36875" startRot="0 0 9.380617" endRot="0 0 10.22452" />
+      <part node="Tube1" startTime="7.0125" endTime="7.36875" startTrans="0 0.09888605 0" endTrans="0 0.1061852 0" />
+      <part node="Tube2" startTime="7.0125" endTime="7.36875" startTrans="0 0.09888605 0" endTrans="0 0.1061852 0" />
+      <part node="Tube3" startTime="7.0125" endTime="7.36875" startTrans="0 0.09888605 0" endTrans="0 0.1061852 0" />
+      <part node="Tube4" startTime="7.0125" endTime="7.36875" startTrans="0 0.09888605 0" endTrans="0 0.1061852 0" />
+      <part node="Tube5" startTime="7.0125" endTime="7.36875" startTrans="0 0.09888605 0" endTrans="0 0.1061852 0" />
+      <part node="tipRight" startTime="7.36875" endTime="7.725" startRot="0 0 26.83704" endRot="0 0 28.71094" />
+      <part node="Ram" startTime="7.36875" endTime="7.725" startRot="0 0 10.22452" endRot="0 0 11.05576" />
+      <part node="Tube1" startTime="7.36875" endTime="7.725" startTrans="0 0.1061852 0" endTrans="0 0.1132539 0" />
+      <part node="Tube2" startTime="7.36875" endTime="7.725" startTrans="0 0.1061852 0" endTrans="0 0.1132539 0" />
+      <part node="Tube3" startTime="7.36875" endTime="7.725" startTrans="0 0.1061852 0" endTrans="0 0.1132539 0" />
+      <part node="Tube4" startTime="7.36875" endTime="7.725" startTrans="0 0.1061852 0" endTrans="0 0.1132539 0" />
+      <part node="Tube5" startTime="7.36875" endTime="7.725" startTrans="0 0.1061852 0" endTrans="0 0.1132539 0" />
+      <part node="tipRight" startTime="7.725" endTime="8.08125" startRot="0 0 28.71094" endRot="0 0 30.52332" />
+      <part node="Ram" startTime="7.725" endTime="8.08125" startRot="0 0 11.05576" endRot="0 0 11.86614" />
+      <part node="Tube1" startTime="7.725" endTime="8.08125" startTrans="0 0.1132539 0" endTrans="0 0.1200367 0" />
+      <part node="Tube2" startTime="7.725" endTime="8.08125" startTrans="0 0.1132539 0" endTrans="0 0.1200367 0" />
+      <part node="Tube3" startTime="7.725" endTime="8.08125" startTrans="0 0.1132539 0" endTrans="0 0.1200367 0" />
+      <part node="Tube4" startTime="7.725" endTime="8.08125" startTrans="0 0.1132539 0" endTrans="0 0.1200367 0" />
+      <part node="Tube5" startTime="7.725" endTime="8.08125" startTrans="0 0.1132539 0" endTrans="0 0.1200367 0" />
+      <part node="tipRight" startTime="8.08125" endTime="8.4375" startRot="0 0 30.52332" endRot="0 0 32.25879" />
+      <part node="Ram" startTime="8.08125" endTime="8.4375" startRot="0 0 11.86614" endRot="0 0 12.64748" />
+      <part node="Tube1" startTime="8.08125" endTime="8.4375" startTrans="0 0.1200367 0" endTrans="0 0.1264807 0" />
+      <part node="Tube2" startTime="8.08125" endTime="8.4375" startTrans="0 0.1200367 0" endTrans="0 0.1264807 0" />
+      <part node="Tube3" startTime="8.08125" endTime="8.4375" startTrans="0 0.1200367 0" endTrans="0 0.1264807 0" />
+      <part node="Tube4" startTime="8.08125" endTime="8.4375" startTrans="0 0.1200367 0" endTrans="0 0.1264807 0" />
+      <part node="Tube5" startTime="8.08125" endTime="8.4375" startTrans="0 0.1200367 0" endTrans="0 0.1264807 0" />
+      <part node="tipRight" startTime="8.4375" endTime="8.79375" startRot="0 0 32.25879" endRot="0 0 33.90198" />
+      <part node="Ram" startTime="8.4375" endTime="8.79375" startRot="0 0 12.64748" endRot="0 0 13.39166" />
+      <part node="Tube1" startTime="8.4375" endTime="8.79375" startTrans="0 0.1264807 0" endTrans="0 0.1325345 0" />
+      <part node="Tube2" startTime="8.4375" endTime="8.79375" startTrans="0 0.1264807 0" endTrans="0 0.1325345 0" />
+      <part node="Tube3" startTime="8.4375" endTime="8.79375" startTrans="0 0.1264807 0" endTrans="0 0.1325345 0" />
+      <part node="Tube4" startTime="8.4375" endTime="8.79375" startTrans="0 0.1264807 0" endTrans="0 0.1325345 0" />
+      <part node="Tube5" startTime="8.4375" endTime="8.79375" startTrans="0 0.1264807 0" endTrans="0 0.1325345 0" />
+      <part node="tipRight" startTime="8.79375" endTime="9.15" startRot="0 0 33.90198" endRot="0 0 35.4375" />
+      <part node="Ram" startTime="8.79375" endTime="9.15" startRot="0 0 13.39166" endRot="0 0 14.09062" />
+      <part node="Tube1" startTime="8.79375" endTime="9.15" startTrans="0 0.1325345 0" endTrans="0 0.1381487 0" />
+      <part node="Tube2" startTime="8.79375" endTime="9.15" startTrans="0 0.1325345 0" endTrans="0 0.1381487 0" />
+      <part node="Tube3" startTime="8.79375" endTime="9.15" startTrans="0 0.1325345 0" endTrans="0 0.1381487 0" />
+      <part node="Tube4" startTime="8.79375" endTime="9.15" startTrans="0 0.1325345 0" endTrans="0 0.1381487 0" />
+      <part node="Tube5" startTime="8.79375" endTime="9.15" startTrans="0 0.1325345 0" endTrans="0 0.1381487 0" />
+      <part node="tipRight" startTime="9.15" endTime="9.50625" startRot="0 0 35.4375" endRot="0 0 36.84998" />
+      <part node="Ram" startTime="9.15" endTime="9.50625" startRot="0 0 14.09062" endRot="0 0 14.73635" />
+      <part node="Tube1" startTime="9.15" endTime="9.50625" startTrans="0 0.1381487 0" endTrans="0 0.1432755 0" />
+      <part node="Tube2" startTime="9.15" endTime="9.50625" startTrans="0 0.1381487 0" endTrans="0 0.1432755 0" />
+      <part node="Tube3" startTime="9.15" endTime="9.50625" startTrans="0 0.1381487 0" endTrans="0 0.1432755 0" />
+      <part node="Tube4" startTime="9.15" endTime="9.50625" startTrans="0 0.1381487 0" endTrans="0 0.1432755 0" />
+      <part node="Tube5" startTime="9.15" endTime="9.50625" startTrans="0 0.1381487 0" endTrans="0 0.1432755 0" />
+      <part node="tipRight" startTime="9.50625" endTime="9.8625" startRot="0 0 36.84998" endRot="0 0 38.12402" />
+      <part node="Ram" startTime="9.50625" endTime="9.8625" startRot="0 0 14.73635" endRot="0 0 15.32094" />
+      <part node="Tube1" startTime="9.50625" endTime="9.8625" startTrans="0 0.1432755 0" endTrans="0 0.1478684 0" />
+      <part node="Tube2" startTime="9.50625" endTime="9.8625" startTrans="0 0.1432755 0" endTrans="0 0.1478684 0" />
+      <part node="Tube3" startTime="9.50625" endTime="9.8625" startTrans="0 0.1432755 0" endTrans="0 0.1478684 0" />
+      <part node="Tube4" startTime="9.50625" endTime="9.8625" startTrans="0 0.1432755 0" endTrans="0 0.1478684 0" />
+      <part node="Tube5" startTime="9.50625" endTime="9.8625" startTrans="0 0.1432755 0" endTrans="0 0.1478684 0" />
+      <part node="tipRight" startTime="9.8625" endTime="10.2188" startRot="0 0 38.12402" endRot="0 0 39.24426" />
+      <part node="Ram" startTime="9.8625" endTime="10.2188" startRot="0 0 15.32094" endRot="0 0 15.83653" />
+      <part node="Tube1" startTime="9.8625" endTime="10.2188" startTrans="0 0.1478684 0" endTrans="0 0.1518816 0" />
+      <part node="Tube2" startTime="9.8625" endTime="10.2188" startTrans="0 0.1478684 0" endTrans="0 0.1518816 0" />
+      <part node="Tube3" startTime="9.8625" endTime="10.2188" startTrans="0 0.1478684 0" endTrans="0 0.1518816 0" />
+      <part node="Tube4" startTime="9.8625" endTime="10.2188" startTrans="0 0.1478684 0" endTrans="0 0.1518816 0" />
+      <part node="Tube5" startTime="9.8625" endTime="10.2188" startTrans="0 0.1478684 0" endTrans="0 0.1518816 0" />
+      <part node="tipRight" startTime="10.2188" endTime="10.575" startRot="0 0 39.24426" endRot="0 0 40.19531" />
+      <part node="Ram" startTime="10.2188" endTime="10.575" startRot="0 0 15.83653" endRot="0 0 16.27534" />
+      <part node="Tube1" startTime="10.2188" endTime="10.575" startTrans="0 0.1518816 0" endTrans="0 0.15527 0" />
+      <part node="Tube2" startTime="10.2188" endTime="10.575" startTrans="0 0.1518816 0" endTrans="0 0.15527 0" />
+      <part node="Tube3" startTime="10.2188" endTime="10.575" startTrans="0 0.1518816 0" endTrans="0 0.15527 0" />
+      <part node="Tube4" startTime="10.2188" endTime="10.575" startTrans="0 0.1518816 0" endTrans="0 0.15527 0" />
+      <part node="Tube5" startTime="10.2188" endTime="10.575" startTrans="0 0.1518816 0" endTrans="0 0.15527 0" />
+      <part node="tipRight" startTime="10.575" endTime="10.9313" startRot="0 0 40.19531" endRot="0 0 40.96179" />
+      <part node="Ram" startTime="10.575" endTime="10.9313" startRot="0 0 16.27534" endRot="0 0 16.62969" />
+      <part node="Tube1" startTime="10.575" endTime="10.9313" startTrans="0 0.15527 0" endTrans="0 0.157988 0" />
+      <part node="Tube2" startTime="10.575" endTime="10.9313" startTrans="0 0.15527 0" endTrans="0 0.157988 0" />
+      <part node="Tube3" startTime="10.575" endTime="10.9313" startTrans="0 0.15527 0" endTrans="0 0.157988 0" />
+      <part node="Tube4" startTime="10.575" endTime="10.9313" startTrans="0 0.15527 0" endTrans="0 0.157988 0" />
+      <part node="Tube5" startTime="10.575" endTime="10.9313" startTrans="0 0.15527 0" endTrans="0 0.157988 0" />
+      <part node="tipRight" startTime="10.9313" endTime="11.2875" startRot="0 0 40.96179" endRot="0 0 41.52832" />
+      <part node="Ram" startTime="10.9313" endTime="11.2875" startRot="0 0 16.62969" endRot="0 0 16.89199" />
+      <part node="Tube1" startTime="10.9313" endTime="11.2875" startTrans="0 0.157988 0" endTrans="0 0.1599896 0" />
+      <part node="Tube2" startTime="10.9313" endTime="11.2875" startTrans="0 0.157988 0" endTrans="0 0.1599896 0" />
+      <part node="Tube3" startTime="10.9313" endTime="11.2875" startTrans="0 0.157988 0" endTrans="0 0.1599896 0" />
+      <part node="Tube4" startTime="10.9313" endTime="11.2875" startTrans="0 0.157988 0" endTrans="0 0.1599896 0" />
+      <part node="Tube5" startTime="10.9313" endTime="11.2875" startTrans="0 0.157988 0" endTrans="0 0.1599896 0" />
+      <part node="tipRight" startTime="11.2875" endTime="11.6438" startRot="0 0 41.52832" endRot="0 0 41.87952" />
+      <part node="Ram" startTime="11.2875" endTime="11.6438" startRot="0 0 16.89199" endRot="0 0 17.05475" />
+      <part node="Tube1" startTime="11.2875" endTime="11.6438" startTrans="0 0.1599896 0" endTrans="0 0.1612272 0" />
+      <part node="Tube2" startTime="11.2875" endTime="11.6438" startTrans="0 0.1599896 0" endTrans="0 0.1612272 0" />
+      <part node="Tube3" startTime="11.2875" endTime="11.6438" startTrans="0 0.1599896 0" endTrans="0 0.1612272 0" />
+      <part node="Tube4" startTime="11.2875" endTime="11.6438" startTrans="0 0.1599896 0" endTrans="0 0.1612272 0" />
+      <part node="Tube5" startTime="11.2875" endTime="11.6438" startTrans="0 0.1599896 0" endTrans="0 0.1612272 0" />
+      <part node="tipRight" startTime="11.6438" endTime="12" startRot="0 0 41.87952" endRot="0 0 42" />
+      <part node="Ram" startTime="11.6438" endTime="12" startRot="0 0 17.05475" endRot="0 0 17.11062" />
+      <part node="Tube1" startTime="11.6438" endTime="12" startTrans="0 0.1612272 0" endTrans="0 0.1616512 0" />
+      <part node="Tube2" startTime="11.6438" endTime="12" startTrans="0 0.1612272 0" endTrans="0 0.1616512 0" />
+      <part node="Tube3" startTime="11.6438" endTime="12" startTrans="0 0.1612272 0" endTrans="0 0.1616512 0" />
+      <part node="Tube4" startTime="11.6438" endTime="12" startTrans="0 0.1612272 0" endTrans="0 0.1616512 0" />
+      <part node="Tube5" startTime="11.6438" endTime="12" startTrans="0 0.1612272 0" endTrans="0 0.1616512 0" />
+      <part node="dischargeRight" startTime="0" endTime="4.2" startTipSideEmptyFactor="0.02" endTipSideEmptyFactor="0.02" />
+      <part node="effectsRight" startTime="0" endTime="4.2" startScale="0.12 1 1" endScale="0.12 1 1" />
+      <part node="dischargeRight" startTime="4.2" endTime="4.45" startTipSideEmptyFactor="0.02" endTipSideEmptyFactor="0.03928241" />
+      <part node="effectsRight" startTime="4.2" endTime="4.45" startScale="0.12 1 1" endScale="0.1373148 1 1" />
+      <part node="dischargeRight" startTime="4.45" endTime="4.7" startTipSideEmptyFactor="0.03928241" endTipSideEmptyFactor="0.09259259" />
+      <part node="effectsRight" startTime="4.45" endTime="4.7" startScale="0.1373148 1 1" endScale="0.1851852 1 1" />
+      <part node="dischargeRight" startTime="4.7" endTime="4.95" startTipSideEmptyFactor="0.09259259" endTipSideEmptyFactor="0.173125" />
+      <part node="effectsRight" startTime="4.7" endTime="4.95" startScale="0.1851852 1 1" endScale="0.2575 1 1" />
+      <part node="dischargeRight" startTime="4.95" endTime="5.2" startTipSideEmptyFactor="0.173125" endTipSideEmptyFactor="0.2740741" />
+      <part node="effectsRight" startTime="4.95" endTime="5.2" startScale="0.2575 1 1" endScale="0.3481481 1 1" />
+      <part node="dischargeRight" startTime="5.2" endTime="5.45" startTipSideEmptyFactor="0.2740741" endTipSideEmptyFactor="0.3886343" />
+      <part node="effectsRight" startTime="5.2" endTime="5.45" startScale="0.3481481 1 1" endScale="0.4510185 1 1" />
+      <part node="dischargeRight" startTime="5.45" endTime="5.7" startTipSideEmptyFactor="0.3886343" endTipSideEmptyFactor="0.51" />
+      <part node="effectsRight" startTime="5.45" endTime="5.7" startScale="0.4510185 1 1" endScale="0.56 1 1" />
+      <part node="dischargeRight" startTime="5.7" endTime="5.95" startTipSideEmptyFactor="0.51" endTipSideEmptyFactor="0.6313657" />
+      <part node="effectsRight" startTime="5.7" endTime="5.95" startScale="0.56 1 1" endScale="0.6689815 1 1" />
+      <part node="dischargeRight" startTime="5.95" endTime="6.2" startTipSideEmptyFactor="0.6313657" endTipSideEmptyFactor="0.7459259" />
+      <part node="effectsRight" startTime="5.95" endTime="6.2" startScale="0.6689815 1 1" endScale="0.7718519 1 1" />
+      <part node="dischargeRight" startTime="6.2" endTime="6.45" startTipSideEmptyFactor="0.7459259" endTipSideEmptyFactor="0.846875" />
+      <part node="effectsRight" startTime="6.2" endTime="6.45" startScale="0.7718519 1 1" endScale="0.8625 1 1" />
+      <part node="dischargeRight" startTime="6.45" endTime="6.7" startTipSideEmptyFactor="0.846875" endTipSideEmptyFactor="0.9274074" />
+      <part node="effectsRight" startTime="6.45" endTime="6.7" startScale="0.8625 1 1" endScale="0.9348148 1 1" />
+      <part node="dischargeRight" startTime="6.7" endTime="6.95" startTipSideEmptyFactor="0.9274074" endTipSideEmptyFactor="0.9807176" />
+      <part node="effectsRight" startTime="6.7" endTime="6.95" startScale="0.9348148 1 1" endScale="0.9826852 1 1" />
+      <part node="dischargeRight" startTime="6.95" endTime="7.2" startTipSideEmptyFactor="0.9807176" endTipSideEmptyFactor="1" />
+      <part node="effectsRight" startTime="6.95" endTime="7.2" startScale="0.9826852 1 1" endScale="1 1 1" />
+      <sound template="hydraulicOpen05" direction="1" startTime="0.01" endTime="11.99" fadeIn="0.1" fadeOut="0.1" />
+      <sound template="hydraulicClose02" direction="-1" startTime="0.01" endTime="11.99" fadeIn="0.1" fadeOut="0.1" />
+      <sound template="clackVar2" direction="1" startTime="0.05" />
+      <sound template="cylinderPunch" direction="1" startTime="11.98" />
+      <sound template="trailerCloseImpact_01" direction="-1" startTime="0.12" pitchScale="0.85" />
+      <sound template="latchSmall" direction="-1" startTime="0.02" />
+    </animation>
+  </animations>
+  <wipers>
+    <wiper animName="wiperFrontAnim">
+      <state animSpeed="1" animPause="2" />
+      <state animSpeed="1" animPause="0" />
+      <state animSpeed="1.5" animPause="0" />
+    </wiper>
+  </wipers>
+  <baseColorConfigurations useDefaultColors="false" title="$l10n_configuration_baseColor">
+    <baseColorConfiguration color="0.84 0.816 0.748" name="$l10n_ui_colorBeige" isDefault="true" />
+    <baseColorConfiguration color="SHARED_RED1" name="$l10n_ui_colorRed" />
+    <baseColorConfiguration color="SHARED_REDCRIMSON" name="$l10n_ui_colorRedCrimson" />
+    <baseColorConfiguration color="MERCEDES_UNIMOG_ORANGE" name="$l10n_ui_colorOrange" />
+    <baseColorConfiguration color="SHARED_BLUE1" name="$l10n_ui_colorBlueNavy" />
+    <baseColorConfiguration color="BUEHRER_GREEN1" name="$l10n_ui_colorGreen" />
+    <baseColorConfiguration color="LIZARD_OLIVE1" name="$l10n_ui_colorGreenOlive" />
+    <baseColorConfiguration color="SHARED_YELLOW1" name="$l10n_ui_colorYellow" />
+    <baseColorConfiguration color="SHARED_SILVER" name="$l10n_ui_colorSilver" />
+    <baseColorConfiguration color="SHARED_GREYDARK" name="$l10n_ui_colorGreyDark" />
+    <baseColorConfiguration color="SHARED_BLACKJET" name="$l10n_ui_colorBlackJet" />
+    <baseColorConfiguration color="SHARED_WHITE2" name="$l10n_ui_colorWhite" />
+    <material materialSlotName="fw_cabPaint" materialTemplateUseColorOnly="true" />
+  </baseColorConfigurations>
+  <designColorConfigurations useDefaultColors="false" title="$l10n_r3dFrame">
+    <designColorConfiguration color="0.043 0.051 0.062" name="$l10n_r3dTruckBlack" isDefault="true" />
+    <designColorConfiguration color="0.84 0.816 0.748" name="$l10n_ui_colorBeige" />
+    <designColorConfiguration color="SHARED_RED1" name="$l10n_ui_colorRed" />
+    <designColorConfiguration color="SHARED_REDCRIMSON" name="$l10n_ui_colorRedCrimson" />
+    <designColorConfiguration color="MERCEDES_UNIMOG_ORANGE" name="$l10n_ui_colorOrange" />
+    <designColorConfiguration color="SHARED_BLUE1" name="$l10n_ui_colorBlueNavy" />
+    <designColorConfiguration color="BUEHRER_GREEN1" name="$l10n_ui_colorGreen" />
+    <designColorConfiguration color="LIZARD_OLIVE1" name="$l10n_ui_colorGreenOlive" />
+    <designColorConfiguration color="SHARED_YELLOW1" name="$l10n_ui_colorYellow" />
+    <designColorConfiguration color="SHARED_SILVER" name="$l10n_ui_colorSilver" />
+    <designColorConfiguration color="SHARED_GREYDARK" name="$l10n_ui_colorGreyDark" />
+    <designColorConfiguration color="SHARED_BLACKJET" name="$l10n_ui_colorBlackJet" />
+    <designColorConfiguration color="SHARED_WHITE2" name="$l10n_ui_colorWhite" />
+    <material materialSlotName="fw_truckRahmenlack" materialTemplateUseColorOnly="true" />
+    <material materialSlotName="fw_frame" materialTemplateUseColorOnly="true" />
+  </designColorConfigurations>
+  <rimColorConfigurations useDefaultColors="false">
+    <rimColorConfiguration materialTemplateName="RIM_DEFAULT" />
+    <rimColorConfiguration materialTemplateName="SHARED_RED1" />
+    <rimColorConfiguration materialTemplateName="SHARED_REDCRIMSON" />
+    <rimColorConfiguration materialTemplateName="RIM_CONFIGURATION_WHITE" />
+    <rimColorConfiguration materialTemplateName="RIM_CONFIGURATION_BLACK" />
+  </rimColorConfigurations>
+  <designColor2Configurations title="$l10n_r3dPanels" useDefaultColors="false">
+    <designColor2Configuration color="0.84 0.816 0.748" name="$l10n_ui_colorBeige" isDefault="true" />
+    <designColor2Configuration color="SHARED_RED1" name="$l10n_ui_colorRed" />
+    <designColor2Configuration color="SHARED_REDCRIMSON" name="$l10n_ui_colorRedCrimson" />
+    <designColor2Configuration color="MERCEDES_UNIMOG_ORANGE" name="$l10n_ui_colorOrange" />
+    <designColor2Configuration color="SHARED_BLUE1" name="$l10n_ui_colorBlueNavy" />
+    <designColor2Configuration color="BUEHRER_GREEN1" name="$l10n_ui_colorGreen" />
+    <designColor2Configuration color="LIZARD_OLIVE1" name="$l10n_ui_colorGreenOlive" />
+    <designColor2Configuration color="SHARED_YELLOW1" name="$l10n_ui_colorYellow" />
+    <designColor2Configuration color="SHARED_SILVER" name="$l10n_ui_colorSilver" />
+    <designColor2Configuration color="SHARED_GREYDARK" name="$l10n_ui_colorGreyDark" />
+    <designColor2Configuration color="SHARED_BLACKJET" name="$l10n_ui_colorBlackJet" />
+    <designColor2Configuration color="SHARED_WHITE2" name="$l10n_ui_colorWhite" />
+    <material materialSlotName="fw_panel" materialTemplateUseColorOnly="true" />
+  </designColor2Configurations>
+  <fillUnit>
+    <fillUnitConfigurations>
+      <fillUnitConfiguration name="$l10n_r3dStandard" price="0">
+        <fillUnits>
+          <fillUnit unitTextOverride="$l10n_unit_literShort" showOnHud="false" showInShop="false" fillTypes="diesel" capacity="755">
+            <dashboard displayType="ROT" node="ZeigerDiesel" valueType="fillLevel" rotAxis="3" minValueRot="0" maxValueRot="755" minRot="46" maxRot="-46" doInterpolation="true" interpolationSpeed="10" groups="MOTOR_ACTIVE" />
+            <exactFillRootNode node="exactFillRootNodeFuel" />
+          </fillUnit>
+          <fillUnit unitTextOverride="$l10n_unit_literShort" showOnHud="false" showInShop="false" showOnInfoHud="false" fillTypes="def" capacity="64">
+                        </fillUnit>
+          <fillUnit unitTextOverride="$l10n_unit_literShort" showOnHud="false" showInShop="false" showOnInfoHud="false" fillTypes="air" capacity="4000">
+            <dashboard displayType="ROT" node="ZeigerLuft" valueType="fillLevel" rotAxis="3" minValueRot="0" maxValueRot="4000" minRot="46" maxRot="-46" doInterpolation="true" interpolationSpeed="10" />
+            <dashboard displayType="VISIBILITY" node="LampeLuft" valueType="fillLevelWarning" idleValue="0" warningThresholdMax="2500" groups="MOTOR_RUNNING" />
+          </fillUnit>
+          <fillUnit shopDisplayUnit="CUBICMETER" fillTypeCategories="BULK" capacity="15000" allowAILoading="true">
+            <exactFillRootNode node="exactFillRootNode" />
+            <autoAimTargetNode node="fillAutoAimTarget" startZ="1.75" endZ="-1.75" invert="false" startPercentage="50" />
+          </fillUnit>
+        </fillUnits>
+        <size height="3.50" />
+      </fillUnitConfiguration>
+      <fillUnitConfiguration name="$l10n_r3dHigh" price="3200">
+        <fillUnits>
+          <fillUnit unitTextOverride="$l10n_unit_literShort" showOnHud="false" showInShop="false" fillTypes="diesel" capacity="755">
+            <dashboard displayType="ROT" node="ZeigerDiesel" valueType="fillLevel" rotAxis="3" minValueRot="0" maxValueRot="755" minRot="46" maxRot="-46" doInterpolation="true" interpolationSpeed="10" groups="MOTOR_ACTIVE" />
+            <exactFillRootNode node="exactFillRootNodeFuel" />
+          </fillUnit>
+          <fillUnit unitTextOverride="$l10n_unit_literShort" showOnHud="false" showInShop="false" showOnInfoHud="false" fillTypes="def" capacity="64">
+                        </fillUnit>
+          <fillUnit unitTextOverride="$l10n_unit_literShort" showOnHud="false" showInShop="false" showOnInfoHud="false" fillTypes="air" capacity="4000">
+            <dashboard displayType="ROT" node="ZeigerLuft" valueType="fillLevel" rotAxis="3" minValueRot="0" maxValueRot="4000" minRot="46" maxRot="-46" doInterpolation="true" interpolationSpeed="10" />
+            <dashboard displayType="VISIBILITY" node="LampeLuft" valueType="fillLevelWarning" idleValue="0" warningThresholdMax="2500" groups="MOTOR_RUNNING" />
+          </fillUnit>
+          <fillUnit shopDisplayUnit="CUBICMETER" fillTypeCategories="BULK" capacity="20000" allowAILoading="true">
+            <exactFillRootNode node="exactFillRootNode" />
+            <autoAimTargetNode node="fillAutoAimTarget" startZ="1.75" endZ="-1.75" invert="false" startPercentage="50" />
+          </fillUnit>
+        </fillUnits>
+        <size height="3.50" />
+        <objectChange node="TopBed" visibilityActive="true" visibilityInactive="false" />
+        <objectChange node="TopLeft" visibilityActive="true" visibilityInactive="false" />
+        <objectChange node="TopRight" visibilityActive="true" visibilityInactive="false" />
+        <objectChange node="TopRear" visibilityActive="true" visibilityInactive="false" />
+        <objectChange node="wallUpperFront" compoundChildActive="true" compoundChildInactive="false" />
+        <objectChange node="wallUpperLeft" compoundChildActive="true" compoundChildInactive="false" />
+        <objectChange node="wallUpperRight" compoundChildActive="true" compoundChildInactive="false" />
+        <objectChange node="wallUpperRear" compoundChildActive="true" compoundChildInactive="false" />
+        <objectChange node="exactFillRootNode" translationActive="0 3.64 0" translationInactive="0 3.14 0" />
+        <objectChange node="fillAutoAimTarget" translationActive="0 3.35 0" translationInactive="0 2.85 0" />
+        <component node="fh16_main_component1" additionalMass="210" additionalMassNode="upperMass" useTotalMassReference="false" />
+      </fillUnitConfiguration>
+    </fillUnitConfigurations>
+  </fillUnit>
+  <fillVolume>
+    <fillVolumeConfigurations>
+      <fillVolumeConfiguration>
+        <volumes>
+          <volume node="fillVolume" fillUnitIndex="4" maxDelta="0.1" maxAllowedHeapAngle="30" />
+        </volumes>
+      </fillVolumeConfiguration>
+      <fillVolumeConfiguration>
+        <volumes>
+          <volume node="fillHigh" fillUnitIndex="4" maxDelta="0.1" maxAllowedHeapAngle="30" />
+        </volumes>
+      </fillVolumeConfiguration>
+    </fillVolumeConfigurations>
+    <unloadInfos>
+      <unloadInfo>
+        <node node="unloadRear" width="2.4" length="4.2" />
+      </unloadInfo>
+      <unloadInfo>
+        <node node="unloadLeft" width="4.2" length="2.4" />
+      </unloadInfo>
+      <unloadInfo>
+        <node node="unloadRight" width="4.2" length="2.4" />
+      </unloadInfo>
+    </unloadInfos>
+    <heightNodes>
+      <heightNode fillVolumeIndex="1">
+        <refNode node="heightRearA" />
+        <refNode node="heightRearB" />
+        <node node="grainRear" baseScale="1 1 1" transAxis="0 1 0" transMax="0 0.30 0" orientateToWorldY="true" />
+      </heightNode>
+      <heightNode fillVolumeIndex="1">
+        <refNode node="heightLeftA" />
+        <refNode node="heightLeftB" />
+        <node node="grainLeft" baseScale="1 1 1" transAxis="0 1 0" transMax="0 0.30 0" orientateToWorldY="true" />
+      </heightNode>
+      <heightNode fillVolumeIndex="1">
+        <refNode node="heightRightA" />
+        <refNode node="heightRightB" />
+        <node node="grainRight" baseScale="1 1 1" transAxis="0 1 0" transMax="0 0.30 0" orientateToWorldY="true" />
+      </heightNode>
+    </heightNodes>
+  </fillVolume>
+  <configurationSets title="$l10n_r3dWalls">
+    <configurationSet name="$l10n_r3dStandard" isDefault="true">
+      <configuration name="fillUnit" index="1" />
+      <configuration name="fillVolume" index="1" />
+    </configurationSet>
+    <configurationSet name="$l10n_r3dHigh" isDefault="false">
+      <configuration name="fillUnit" index="2" />
+      <configuration name="fillVolume" index="2" />
+    </configurationSet>
+  </configurationSets>
+  <trailer>
+    <trailerConfigurations>
+      <trailerConfiguration>
+        <trailer>
+          <tipSide name="$l10n_info_tipSideBack" dischargeNodeIndex="1">
+            <animation name="tipAnimationRear" startTipTime="0.35" speedScale="1" closeSpeedScale="1" />
+          </tipSide>
+          <tipSide name="$l10n_info_tipSideLeft" dischargeNodeIndex="2">
+            <animation name="tipAnimationLeft" startTipTime="0.35" speedScale="1" closeSpeedScale="1" />
+          </tipSide>
+          <tipSide name="$l10n_info_tipSideRight" dischargeNodeIndex="3">
+            <animation name="tipAnimationRight" startTipTime="0.35" speedScale="1" closeSpeedScale="1" />
+          </tipSide>
+        </trailer>
+      </trailerConfiguration>
+    </trailerConfigurations>
+  </trailer>
+  <dischargeable>
+    <dischargeNode node="dischargeRear" emptySpeed="2900" effectTurnOffThreshold="0.1" fillUnitIndex="4" unloadInfoIndex="1" allowAIDischarge="true">
+      <info width="2.4" length="0.5" />
+      <effects>
+        <effectNode effectClass="TipEffect">
+          <effectNode effectNode="particleRear" effectClass="ParticleEffect" materialType="unloadingParticle" />
+          <effectNode effectNode="grainRear" materialType="unloading" fadeInTime="1.2" fadeOutTime="0.45" extraDistanceNode="dischargeRear" extraDistance="0.4" />
+        </effectNode>
+        <effectNode effectNode="smokeRear" materialType="unloadingSmoke" fadeInTime="0.55" fadeOutTime="0.45" />
+      </effects>
+    </dischargeNode>
+    <dischargeNode node="dischargeLeft" emptySpeed="2900" effectTurnOffThreshold="0.1" fillUnitIndex="4" unloadInfoIndex="2" allowAIDischarge="false">
+      <info width="4.2" length="0.5" />
+      <effects>
+        <effectNode effectClass="TipEffect">
+          <effectNode effectNode="particleLeft" effectClass="ParticleEffect" materialType="unloadingParticle" />
+          <effectNode effectNode="grainLeft" materialType="unloading" fadeInTime="1.2" fadeOutTime="0.45" extraDistanceNode="dischargeLeft" extraDistance="0.4" />
+        </effectNode>
+        <effectNode effectNode="smokeLeft" materialType="unloadingSmoke" fadeInTime="0.55" fadeOutTime="0.45" />
+      </effects>
+    </dischargeNode>
+    <dischargeNode node="dischargeRight" emptySpeed="2900" effectTurnOffThreshold="0.1" fillUnitIndex="4" unloadInfoIndex="3" allowAIDischarge="false">
+      <info width="4.2" length="0.5" />
+      <effects>
+        <effectNode effectClass="TipEffect">
+          <effectNode effectNode="particleRight" effectClass="ParticleEffect" materialType="unloadingParticle" />
+          <effectNode effectNode="grainRight" materialType="unloading" fadeInTime="1.2" fadeOutTime="0.45" extraDistanceNode="dischargeRight" extraDistance="0.4" />
+        </effectNode>
+        <effectNode effectNode="smokeRight" materialType="unloadingSmoke" fadeInTime="0.55" fadeOutTime="0.45" />
+      </effects>
+    </dischargeNode>
+  </dischargeable>
+  <i3dMappings>
+    <i3dMapping id="AuxHigh" node="0&gt;6|7" />
+    <i3dMapping id="BlinkLeft" node="0&gt;6|8" />
+    <i3dMapping id="BlinkRight" node="0&gt;6|9" />
+    <i3dMapping id="Brake" node="0&gt;6|10" />
+    <i3dMapping id="FW_Auspuffklappe" node="0&gt;6|81|5" />
+    <i3dMapping id="FW_Endrohr" node="0&gt;6|80" />
+    <i3dMapping id="FW_Hochrohr" node="0&gt;6|81" />
+    <i3dMapping id="FW_K80" node="0&gt;6|27" />
+    <i3dMapping id="FW_Luftfilter" node="0&gt;6|82" />
+    <i3dMapping id="FW_SoloFenders" node="0&gt;6|83" />
+    <i3dMapping id="FW_Tandem" node="0&gt;6|85" />
+    <i3dMapping id="FW_Toolbox" node="0&gt;6|84" />
+    <i3dMapping id="FW_Typ2660" node="0&gt;6|50" />
+    <i3dMapping id="FW_Typ2670" node="0&gt;6|51" />
+    <i3dMapping id="FW_Typ2680" node="0&gt;6|52" />
+    <i3dMapping id="FW_Zapfwellenschutz" node="0&gt;6|35|3" />
+    <i3dMapping id="FW_Zugmaul" node="0&gt;6|26" />
+    <i3dMapping id="LampeFern" node="0&gt;6|19" />
+    <i3dMapping id="LampeLinks" node="0&gt;6|18" />
+    <i3dMapping id="LampeLuft" node="0&gt;6|17" />
+    <i3dMapping id="LampePark" node="0&gt;6|16" />
+    <i3dMapping id="LampeRechts" node="0&gt;6|20" />
+    <i3dMapping id="LampeWarn" node="0&gt;6|22" />
+    <i3dMapping id="LampeWasser" node="0&gt;6|21" />
+    <i3dMapping id="Lampentest" node="0&gt;6|15" />
+    <i3dMapping id="Left" node="0&gt;24|1|0|0|0|8" />
+    <i3dMapping id="LichtSkalen" node="0&gt;6|23" />
+    <i3dMapping id="LichtZeigerDiesel" node="0&gt;6|72|0|0" />
+    <i3dMapping id="LichtZeigerLuft" node="0&gt;6|69|0|0" />
+    <i3dMapping id="LichtZeigerOel" node="0&gt;6|71|0|0" />
+    <i3dMapping id="LichtZeigerRPM" node="0&gt;6|68|0|0" />
+    <i3dMapping id="LichtZeigerSpeed" node="0&gt;6|67|0|0" />
+    <i3dMapping id="LichtZeigerWasser" node="0&gt;6|70|0|0" />
+    <i3dMapping id="LowBeam" node="0&gt;6|2" />
+    <i3dMapping id="Ram" node="0&gt;24|2" />
+    <i3dMapping id="Rear" node="0&gt;24|1|0|0|0|12" />
+    <i3dMapping id="Reverse" node="0&gt;6|11" />
+    <i3dMapping id="Right" node="0&gt;24|1|0|0|0|10" />
+    <i3dMapping id="RoofCorner" node="0&gt;6|5" />
+    <i3dMapping id="RoofPosition" node="0&gt;6|4" />
+    <i3dMapping id="Tail" node="0&gt;6|3" />
+    <i3dMapping id="TankMarker" node="0&gt;6|6" />
+    <i3dMapping id="TopBed" node="0&gt;24|1|0|0|0|4" />
+    <i3dMapping id="TopLeft" node="0&gt;24|1|0|0|0|5" />
+    <i3dMapping id="TopRear" node="0&gt;24|1|0|0|0|7" />
+    <i3dMapping id="TopRight" node="0&gt;24|1|0|0|0|6" />
+    <i3dMapping id="Tube1" node="0&gt;24|2|1" />
+    <i3dMapping id="Tube2" node="0&gt;24|2|1|2" />
+    <i3dMapping id="Tube3" node="0&gt;24|2|1|2|2" />
+    <i3dMapping id="Tube4" node="0&gt;24|2|1|2|2|2" />
+    <i3dMapping id="Tube5" node="0&gt;24|2|1|2|2|2|2" />
+    <i3dMapping id="WischerLinks" node="0&gt;6|24|0" />
+    <i3dMapping id="WischerRechts" node="0&gt;6|25|0" />
+    <i3dMapping id="ZeigerDiesel" node="0&gt;6|72|0" />
+    <i3dMapping id="ZeigerLuft" node="0&gt;6|69|0" />
+    <i3dMapping id="ZeigerOel" node="0&gt;6|71|0" />
+    <i3dMapping id="ZeigerRPM" node="0&gt;6|68|0" />
+    <i3dMapping id="ZeigerSpeed" node="0&gt;6|67|0" />
+    <i3dMapping id="ZeigerWasser" node="0&gt;6|70|0" />
+    <i3dMapping id="backLightsHigh" node="0&gt;18|8" />
+    <i3dMapping id="beacon02Left" node="0&gt;18|20" />
+    <i3dMapping id="beacon02Right" node="0&gt;18|21" />
+    <i3dMapping id="beacon09Left" node="0&gt;18|16" />
+    <i3dMapping id="beacon09Right" node="0&gt;18|17" />
+    <i3dMapping id="beacon10Left" node="0&gt;18|18" />
+    <i3dMapping id="beacon10Right" node="0&gt;18|19" />
+    <i3dMapping id="brakeHigh" node="0&gt;18|15" />
+    <i3dMapping id="cameraRaycastNode1" node="0&gt;9" />
+    <i3dMapping id="cameraRaycastNode2" node="0&gt;10" />
+    <i3dMapping id="cameraRaycastNode3" node="0&gt;11" />
+    <i3dMapping id="componentJointAxle" node="0&gt;5" />
+    <i3dMapping id="dischargeLeft" node="0&gt;24|8" />
+    <i3dMapping id="dischargeRear" node="0&gt;24|7" />
+    <i3dMapping id="dischargeRight" node="0&gt;24|9" />
+    <i3dMapping id="effectsLeft" node="0&gt;24|1|0|0|0|24" />
+    <i3dMapping id="effectsRear" node="0&gt;24|1|0|0|0|23" />
+    <i3dMapping id="effectsRight" node="0&gt;24|1|0|0|0|25" />
+    <i3dMapping id="exactFillRootNode" node="0&gt;24|1|0|0|0|15" />
+    <i3dMapping id="exactFillRootNodeFuel" node="0&gt;2" />
+    <i3dMapping id="exitPoint" node="0&gt;7" />
+    <i3dMapping id="fh16_main_component1" node="0&gt;" />
+    <i3dMapping id="fillAutoAimTarget" node="0&gt;24|1|0|0|0|26" />
+    <i3dMapping id="fillHigh" node="0&gt;24|1|0|0|0|22" />
+    <i3dMapping id="fillVolume" node="0&gt;24|1|0|0|0|21" />
+    <i3dMapping id="frontLightHigh" node="0&gt;18|2" />
+    <i3dMapping id="frontLightLow" node="0&gt;18|0" />
+    <i3dMapping id="grainLeft" node="0&gt;24|1|0|0|0|24|1" />
+    <i3dMapping id="grainRear" node="0&gt;24|1|0|0|0|23|1" />
+    <i3dMapping id="grainRight" node="0&gt;24|1|0|0|0|25|1" />
+    <i3dMapping id="heightLeftA" node="0&gt;24|1|0|0|0|29|0" />
+    <i3dMapping id="heightLeftB" node="0&gt;24|1|0|0|0|29|1" />
+    <i3dMapping id="heightRearA" node="0&gt;24|1|0|0|0|28|0" />
+    <i3dMapping id="heightRearB" node="0&gt;24|1|0|0|0|28|1" />
+    <i3dMapping id="heightRightA" node="0&gt;24|1|0|0|0|30|0" />
+    <i3dMapping id="heightRightB" node="0&gt;24|1|0|0|0|30|1" />
+    <i3dMapping id="highBeamHigh" node="0&gt;18|3" />
+    <i3dMapping id="highBeamLow" node="0&gt;18|1" />
+    <i3dMapping id="indoorCamera" node="0&gt;12" />
+    <i3dMapping id="kardanShaft4x2" node="0&gt;21|0" />
+    <i3dMapping id="kardanShaft4x2_fh16" node="0&gt;20|0" />
+    <i3dMapping id="kardanShaftPart_fh16" node="0&gt;19|0" />
+    <i3dMapping id="licensePlateBack" node="0&gt;17" />
+    <i3dMapping id="licensePlateFront" node="0&gt;16" />
+    <i3dMapping id="licensePlateLightHigh" node="0&gt;18|9" />
+    <i3dMapping id="lockLeft" node="0&gt;24|1|0|0|0|9" />
+    <i3dMapping id="lockRear" node="0&gt;24|1|0|0|0|13" />
+    <i3dMapping id="lockRight" node="0&gt;24|1|0|0|0|11" />
+    <i3dMapping id="mirrorLeft" node="0&gt;6|12" />
+    <i3dMapping id="mirrorRight" node="0&gt;6|13" />
+    <i3dMapping id="mirrorRightLower" node="0&gt;6|14" />
+    <i3dMapping id="outdoorCamera" node="0&gt;8|0" />
+    <i3dMapping id="outdoorCameraTarget" node="0&gt;8" />
+    <i3dMapping id="particleLeft" node="0&gt;24|1|0|0|0|24|0" />
+    <i3dMapping id="particleRear" node="0&gt;24|1|0|0|0|23|0" />
+    <i3dMapping id="particleRight" node="0&gt;24|1|0|0|0|25|0" />
+    <i3dMapping id="playerLeftFootTarget" node="0&gt;14" />
+    <i3dMapping id="playerLeftHandTarget" node="0&gt;6|1|0|4" />
+    <i3dMapping id="playerRightFootTarget" node="0&gt;15" />
+    <i3dMapping id="playerRightHandTarget" node="0&gt;6|1|0|5" />
+    <i3dMapping id="playerSkin" node="0&gt;13" />
+    <i3dMapping id="ptoBack" node="0&gt;6|35|4" />
+    <i3dMapping id="rearBarLeft" node="0&gt;6|27|4" />
+    <i3dMapping id="rearBarRight" node="0&gt;6|27|5" />
+    <i3dMapping id="rearIn1" node="0&gt;6|31" />
+    <i3dMapping id="rearIn2" node="0&gt;6|33" />
+    <i3dMapping id="rearOut1" node="0&gt;6|32" />
+    <i3dMapping id="rearOut2" node="0&gt;6|34" />
+    <i3dMapping id="rearPower" node="0&gt;6|30" />
+    <i3dMapping id="rearRed" node="0&gt;6|28" />
+    <i3dMapping id="rearYellow" node="0&gt;6|29" />
+    <i3dMapping id="reverseLightHigh" node="0&gt;18|14" />
+    <i3dMapping id="smokeLeft" node="0&gt;24|1|0|0|0|24|2" />
+    <i3dMapping id="smokeRear" node="0&gt;24|1|0|0|0|23|2" />
+    <i3dMapping id="smokeRight" node="0&gt;24|1|0|0|0|25|2" />
+    <i3dMapping id="smokeSide" node="0&gt;6|80|4" />
+    <i3dMapping id="smokeTop" node="0&gt;6|81|6" />
+    <i3dMapping id="steeringCenterNode" node="0&gt;4" />
+    <i3dMapping id="steeringWheel" node="0&gt;6|1|0" />
+    <i3dMapping id="tandemCenter" node="0&gt;23" />
+    <i3dMapping id="tipLeft" node="0&gt;24|1|0" />
+    <i3dMapping id="tipRear" node="0&gt;24|1" />
+    <i3dMapping id="tipRight" node="0&gt;24|1|0|0" />
+    <i3dMapping id="trailerAttacherJointBack" node="0&gt;6|26|5" />
+    <i3dMapping id="trailerAttacherJointBackLow" node="0&gt;6|27|3" />
+    <i3dMapping id="turnLightLeftBack" node="0&gt;18|10" />
+    <i3dMapping id="turnLightLeftBackLow" node="0&gt;18|11" />
+    <i3dMapping id="turnLightLeftFront" node="0&gt;18|4" />
+    <i3dMapping id="turnLightLeftFrontLow" node="0&gt;18|5" />
+    <i3dMapping id="turnLightRightBack" node="0&gt;18|12" />
+    <i3dMapping id="turnLightRightBackLow" node="0&gt;18|13" />
+    <i3dMapping id="turnLightRightFront" node="0&gt;18|6" />
+    <i3dMapping id="turnLightRightFrontLow" node="0&gt;18|7" />
+    <i3dMapping id="unloadLeft" node="0&gt;24|1|0|0|0|29" />
+    <i3dMapping id="unloadRear" node="0&gt;24|1|0|0|0|28" />
+    <i3dMapping id="unloadRight" node="0&gt;24|1|0|0|0|30" />
+    <i3dMapping id="upperMass" node="0&gt;24|1|0|0|0|27" />
+    <i3dMapping id="wallUpperFront" node="0&gt;24|1|0|0|0|20" />
+    <i3dMapping id="wallUpperLeft" node="0&gt;24|1|0|0|0|16" />
+    <i3dMapping id="wallUpperRear" node="0&gt;24|1|0|0|0|18" />
+    <i3dMapping id="wallUpperRight" node="0&gt;24|1|0|0|0|17" />
+    <i3dMapping id="wheelBack01Left" node="0&gt;3|0" />
+    <i3dMapping id="wheelBack01Right" node="0&gt;3|1" />
+    <i3dMapping id="wheelBack02Left" node="0&gt;22|0" />
+    <i3dMapping id="wheelBack02Right" node="0&gt;22|1" />
+    <i3dMapping id="wheelFrontLeft" node="1&gt;1|0|0|0" />
+    <i3dMapping id="wheelFrontLeftReprPhys" node="1&gt;1|0" />
+    <i3dMapping id="wheelFrontRight" node="1&gt;2|0|0|0" />
+    <i3dMapping id="wheelFrontRightReprPhys" node="1&gt;2|0" />
+  </i3dMappings>
+</vehicle>
