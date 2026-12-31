@@ -43,6 +43,7 @@ def check_archive(archive):
             assert raw.startswith(b"OggS"), name
 
     desc = read_xml(archive, "modDesc.xml")
+    assert desc.findtext("author") == "R3D42", "Unexpected mod author"
     assert desc.findtext("version") == "1.0.0.0", "Unexpected mod version"
     assert desc.findtext("title/de") == desc.findtext("title/en") == "R3D-Kipper"
     assert desc.find("multiplayer").get("supported") == "false"

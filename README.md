@@ -92,14 +92,14 @@ Beim Kippen löst sich die untere Verriegelung. Die Wand pendelt um die Oberkant
 
 ## Mitwirkende und Lizenz
 
-Fahrerhaus, Kipperaufbau, Anbauteile, Skripte und Abstimmung von **R3D**. Das Fahrgestell basiert auf dem Volvo FH16 aus dem LS25-Grundspiel von GIANTS Software. Die Bilder zeigen Studioansichten und eine Vorschau des Zusatzinstruments.
+Fahrerhaus, Kipperaufbau, Anbauteile, Skripte und Abstimmung von **R3D42**. Das Fahrgestell basiert auf dem Volvo FH16 aus dem LS25-Grundspiel von GIANTS Software. Die Bilder zeigen Studioansichten und eine Vorschau des Zusatzinstruments.
 
 - Cummins 855 aus dem **Engine Sound Pack 5.0** von **Kriechbaum**.
 - Mercedes-Benz V10 aus dem **MB V10 Soundpack V 1.0**, zugeschrieben **joeykiller1000**.
 
 Kostenloser, inoffizieller Mod für Farming Simulator 25. GIANTS Software ist weder Herausgeber noch für diesen Mod verantwortlich. [Nutzungsbedingungen von GIANTS Software](https://www.farming-simulator.com/termsAndConditions.php?country=de&lang=de)
 
-Der eigene Quellcode von R3D einschließlich der Lua-Skripte, des eigenen Scheibenwischer-Shaders, der Python-Modellquellen, des Build-Skripts und der Tests steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Er wird ohne Gewähr bereitgestellt. Die Freigabe umfasst keine Soundaufnahmen, Inhalte von GIANTS Software oder sonstige Beiträge Dritter. Für diese Bestandteile gelten die Bedingungen der jeweiligen Rechteinhaber.
+Der eigene Quellcode von R3D42 einschließlich der Lua-Skripte, des eigenen Scheibenwischer-Shaders, der Python-Modellquellen, des Build-Skripts und der Tests steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Er wird ohne Gewähr bereitgestellt. Die Freigabe umfasst keine Soundaufnahmen, Inhalte von GIANTS Software oder sonstige Beiträge Dritter. Für diese Bestandteile gelten die Bedingungen der jeweiligen Rechteinhaber.
 
 ## Für Entwickler
 
