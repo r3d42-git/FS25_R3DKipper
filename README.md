@@ -2,7 +2,7 @@
 
 **Dreiseitenkipper für Farming Simulator 25 · V1.0.0.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DKipper/releases/download/v1.0.0/FS25_R3DKipper.zip) · [Bebildertes Handbuch](docs/R3D-Kipper.pdf) · [Release V1](https://github.com/r3d42-git/FS25_R3DKipper/releases/tag/v1.0.0)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DKipper/releases/download/v1.0.0/FS25_R3DKipper.zip) · [Bebildertes Handbuch](docs/R3D-Kipper.pdf) · [Release V1](https://github.com/r3d42-git/FS25_R3DKipper/releases/tag/v1.0.0) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
 
 ![R3D-Kipper als Zweiachser mit 15.000 Litern Ladevolumen](docs/images/Kipper.png)
 
