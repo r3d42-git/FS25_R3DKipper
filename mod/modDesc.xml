@@ -1,18 +1,52 @@
 <?xml version='1.0' encoding='utf-8'?>
 <modDesc descVersion="105">
   <author>R3D42</author>
-  <version>1.1.0.0</version>
+  <version>1.1.0.1</version>
   <title>
     <de>R3D-Kipper</de>
     <en>R3D-Kipper</en>
   </title>
   <description>
-    <de>Dreiseitenkipper mit zwei oder drei Achsen, 600, 700 oder 780 PS, Automatikallrad, Zugmaul, K80 und Heckzapfwelle. 15.000 l oder 20.000 l mit 50 cm Bordwanderhöhung. Einzelspieler.
+    <de><![CDATA[TRIORD R3D-Kipper
+Shopkategorie: LKW
+Preis: ab 157.000 €
+Leistung: 600, 700 oder 780 PS
+Höchstgeschwindigkeit: 70 km/h
+Tank: 755 l Diesel und 64 l AdBlue
+Kapazität: 15.000 oder 20.000 l
+
+Ausstattung
+Dreiseitenkipper mit optionalem 50-cm-Aufsatz
+Zwei oder drei Achsen mit automatischem Allrad
+Zugmaul, K80 und Heckzapfwelle
+Vier Reifensätze und zwei Motorsounds
+
+Einzelspieler auf PC und Mac
+Mehrspieler nicht getestet (deaktiviert)
+
+Motorsounds
 Cummins 855 · Kriechbaum MegaPack 5.0
-Mercedes Benz V10 Soundpack V1.0 · joeykiller1000</de>
-    <en>Two- or three-axle three-way tipper with 600, 700 or 780 hp, automatic all-wheel drive, pin hitch, K80 and rear PTO. 15,000 l or 20,000 l with 50 cm extensions. Single player.
+Mercedes Benz V10 Soundpack V1.0 · joeykiller1000]]></de>
+    <en><![CDATA[TRIORD R3D-Kipper
+Shop category: Trucks
+Price: from $157,000
+Power: 600, 700 or 780 hp
+Top speed: 43 mph (70 km/h)
+Tanks: 755 l diesel and 64 l DEF
+Capacity: 15,000 or 20,000 l
+
+Equipment
+Three-way tipper with optional 50 cm side extensions
+Two or three axles with automatic all-wheel drive
+Pin hitch, K80 ball hitch and rear PTO
+Four tyre options and two engine sounds
+
+Single player on PC and Mac
+Multiplayer not tested (disabled)
+
+Engine sound credits
 Cummins 855 · Kriechbaum MegaPack 5.0
-Mercedes Benz V10 Soundpack V1.0 · joeykiller1000</en>
+Mercedes Benz V10 Soundpack V1.0 · joeykiller1000]]></en>
   </description>
   <iconFilename>icon.dds</iconFilename>
   <multiplayer supported="false" />
