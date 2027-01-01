@@ -1,8 +1,8 @@
 # TRIORD R3D-Kipper
 
-**Dreiseitenkipper für Farming Simulator 25 · V1.1.0.0 · PC und Mac · Einzelspieler**
+**Dreiseitenkipper für Farming Simulator 25 · V1.1.1.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DKipper/releases/download/v1.1.0/FS25_R3DKipper.zip) · [Bebildertes Handbuch](docs/R3D-Kipper.pdf) · [Release v1.1.0](https://github.com/r3d42-git/FS25_R3DKipper/releases/tag/v1.1.0) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DKipper/releases/download/v1.1.1/FS25_R3DKipper.zip) · [Bebildertes Handbuch](docs/R3D-Kipper.pdf) · [Release v1.1.1](https://github.com/r3d42-git/FS25_R3DKipper/releases/tag/v1.1.1) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
 
 ![R3D-Kipper mit TRIORD-Schild an der Fahrertür](docs/images/TRIORD.png)
 
@@ -14,7 +14,9 @@ Am Abladegitter kannst du parallel anhalten und über die linke oder rechte Bord
 
 ## Installation
 
-1. Lade [FS25_R3DKipper.zip](https://github.com/r3d42-git/FS25_R3DKipper/releases/download/v1.1.0/FS25_R3DKipper.zip) herunter. Die von GitHub erzeugten Archive „Source code“ sind für Entwickler gedacht.
+Unter **Installiert** findest du jetzt Preis, Leistung, Ladevolumen und Ausstattung.
+
+1. Lade [FS25_R3DKipper.zip](https://github.com/r3d42-git/FS25_R3DKipper/releases/download/v1.1.1/FS25_R3DKipper.zip) herunter. Die von GitHub erzeugten Archive „Source code“ sind für Entwickler gedacht.
 2. Beende LS25 und lege die ZIP ungeöffnet in den Ordner `mods` deines LS25-Profils. Ersetze eine frühere Version unter demselben Dateinamen.
 3. Aktiviere **R3D-Kipper** bei der Spielstandauswahl. Im Shop findest du beide Fahrwerke unter **Fahrzeuge → LKW → TRIORD R3D-Kipper**.
 

@@ -44,7 +44,7 @@ def check_archive(archive):
 
     desc = read_xml(archive, "modDesc.xml")
     assert desc.findtext("author") == "R3D42", "Unexpected mod author"
-    assert desc.findtext("version") == "1.1.0.1", "Unexpected mod version"
+    assert desc.findtext("version") == "1.1.1.0", "Unexpected mod version"
     assert desc.findtext("title/de") == desc.findtext("title/en") == "R3D-Kipper"
     assert desc.find("multiplayer").get("supported") == "false"
     assert desc.findtext("iconFilename") in names
